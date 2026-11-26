@@ -1,0 +1,141 @@
+{
+  "org": "Sample State Parastatal (synthetic)",
+  "slug": "sample-parastatal",
+  "sector": "parastatal",
+  "synthetic": true,
+  "scale": "0 none, 1 ad hoc, 2 repeatable, 3 defined, 4 managed, 5 optimizing",
+  "scores": {
+    "STR-01": {
+      "current": 2,
+      "target": 4
+    },
+    "STR-02": {
+      "current": 3,
+      "target": 4
+    },
+    "STR-03": {
+      "current": 2,
+      "target": 4
+    },
+    "STR-04": {
+      "current": 1,
+      "target": 2
+    },
+    "ORG-01": {
+      "current": 1,
+      "target": 3
+    },
+    "ORG-02": {
+      "current": 1,
+      "target": 3
+    },
+    "ORG-03": {
+      "current": 1,
+      "target": 3
+    },
+    "ORG-04": {
+      "current": 1,
+      "target": 3
+    },
+    "ORG-05": {
+      "current": 1,
+      "target": 3
+    },
+    "GOV-01": {
+      "current": 2,
+      "target": 4
+    },
+    "GOV-02": {
+      "current": 2,
+      "target": 4
+    },
+    "GOV-03": {
+      "current": 2,
+      "target": 4
+    },
+    "GOV-04": {
+      "current": 2,
+      "target": 4
+    },
+    "GOV-05": {
+      "current": 0,
+      "target": 2
+    },
+    "FIN-01": {
+      "current": 1,
+      "target": 4
+    },
+    "FIN-02": {
+      "current": 1,
+      "target": 4
+    },
+    "PLT-01": {
+      "current": 2,
+      "target": 3
+    },
+    "PLT-02": {
+      "current": 2,
+      "target": 3
+    },
+    "PLT-03": {
+      "current": 2,
+      "target": 3
+    },
+    "PLT-04": {
+      "current": 1,
+      "target": 2
+    },
+    "PLT-05": {
+      "current": 2,
+      "target": 3
+    },
+    "PLT-06": {
+      "current": 3,
+      "target": 3
+    },
+    "SEC-01": {
+      "current": 2,
+      "target": 4
+    },
+    "SEC-02": {
+      "current": 2,
+      "target": 4
+    },
+    "SEC-03": {
+      "current": 2,
+      "target": 4
+    },
+    "SEC-04": {
+      "current": 1,
+      "target": 3
+    },
+    "SEC-05": {
+      "current": 2,
+      "target": 4
+    },
+    "SEC-06": {
+      "current": 2,
+      "target": 4
+    },
+    "OPS-01": {
+      "current": 2,
+      "target": 3
+    },
+    "OPS-02": {
+      "current": 2,
+      "target": 3
+    },
+    "OPS-03": {
+      "current": 1,
+      "target": 3
+    },
+    "OPS-04": {
+      "current": 2,
+      "target": 3
+    },
+    "OPS-05": {
+      "current": 2,
+      "target": 3
+    }
+  }
+}

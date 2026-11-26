@@ -1,0 +1,434 @@
+{
+  "roles": [
+    "CEO",
+    "CIO",
+    "CTO",
+    "CISO",
+    "CFO",
+    "CRO",
+    "CHRO",
+    "CDO",
+    "COO"
+  ],
+  "note": "Default executive RACI. One Accountable per capability. Override per organisation; the validator enforces the one-A rule.",
+  "max_accountable_per_role": 8,
+  "assignments": {
+    "STR-01": {
+      "A": "CEO",
+      "R": [
+        "CIO"
+      ],
+      "C": [
+        "CFO",
+        "CTO"
+      ],
+      "I": [
+        "CRO"
+      ]
+    },
+    "STR-02": {
+      "A": "CIO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "COO",
+        "CFO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "STR-03": {
+      "A": "CTO",
+      "R": [
+        "CIO"
+      ],
+      "C": [
+        "CEO"
+      ],
+      "I": [
+        "CFO"
+      ]
+    },
+    "STR-04": {
+      "A": "CDO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "CFO",
+        "CRO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "ORG-01": {
+      "A": "CEO",
+      "R": [
+        "CIO"
+      ],
+      "C": [
+        "CHRO"
+      ],
+      "I": [
+        "CFO"
+      ]
+    },
+    "ORG-02": {
+      "A": "CIO",
+      "R": [
+        "CTO",
+        "CHRO"
+      ],
+      "C": [
+        "COO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "ORG-03": {
+      "A": "CHRO",
+      "R": [
+        "CIO",
+        "CTO"
+      ],
+      "C": [
+        "COO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "ORG-04": {
+      "A": "CHRO",
+      "R": [
+        "CIO"
+      ],
+      "C": [
+        "COO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "ORG-05": {
+      "A": "COO",
+      "R": [
+        "CIO"
+      ],
+      "C": [
+        "CFO",
+        "CRO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "GOV-01": {
+      "A": "CIO",
+      "R": [
+        "CTO",
+        "CISO"
+      ],
+      "C": [
+        "CRO",
+        "CFO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "GOV-02": {
+      "A": "CRO",
+      "R": [
+        "CISO",
+        "CIO"
+      ],
+      "C": [
+        "CDO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "GOV-03": {
+      "A": "COO",
+      "R": [
+        "CIO"
+      ],
+      "C": [
+        "CFO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "GOV-04": {
+      "A": "CDO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "CRO",
+        "CISO"
+      ],
+      "I": [
+        "CIO"
+      ]
+    },
+    "GOV-05": {
+      "A": "CRO",
+      "R": [
+        "COO",
+        "CIO"
+      ],
+      "C": [
+        "CFO",
+        "CISO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "FIN-01": {
+      "A": "CFO",
+      "R": [
+        "CIO",
+        "CTO"
+      ],
+      "C": [
+        "COO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "FIN-02": {
+      "A": "CFO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "CIO"
+      ],
+      "I": [
+        "COO"
+      ]
+    },
+    "PLT-01": {
+      "A": "CTO",
+      "R": [
+        "CIO",
+        "CISO"
+      ],
+      "C": [
+        "CRO"
+      ],
+      "I": [
+        "CFO"
+      ]
+    },
+    "PLT-02": {
+      "A": "CTO",
+      "R": [
+        "CISO"
+      ],
+      "C": [
+        "CIO"
+      ],
+      "I": [
+        "COO"
+      ]
+    },
+    "PLT-03": {
+      "A": "CTO",
+      "R": [
+        "CIO"
+      ],
+      "C": [
+        "CISO"
+      ],
+      "I": [
+        "COO"
+      ]
+    },
+    "PLT-04": {
+      "A": "CDO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "CISO"
+      ],
+      "I": [
+        "CIO"
+      ]
+    },
+    "PLT-05": {
+      "A": "CTO",
+      "R": [
+        "CIO"
+      ],
+      "C": [
+        "CISO"
+      ],
+      "I": [
+        "COO"
+      ]
+    },
+    "PLT-06": {
+      "A": "CIO",
+      "R": [
+        "CTO",
+        "COO"
+      ],
+      "C": [
+        "CFO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "SEC-01": {
+      "A": "CISO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "CRO",
+        "CIO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "SEC-02": {
+      "A": "CISO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "CHRO",
+        "CIO"
+      ],
+      "I": [
+        "CRO"
+      ]
+    },
+    "SEC-03": {
+      "A": "CISO",
+      "R": [
+        "CTO",
+        "CDO"
+      ],
+      "C": [
+        "CRO"
+      ],
+      "I": [
+        "CIO"
+      ]
+    },
+    "SEC-04": {
+      "A": "CISO",
+      "R": [
+        "COO"
+      ],
+      "C": [
+        "CRO",
+        "CIO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "SEC-05": {
+      "A": "CISO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "CIO"
+      ],
+      "I": [
+        "CRO"
+      ]
+    },
+    "SEC-06": {
+      "A": "CISO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "CIO"
+      ],
+      "I": [
+        "CRO"
+      ]
+    },
+    "OPS-01": {
+      "A": "COO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "CISO"
+      ],
+      "I": [
+        "CIO"
+      ]
+    },
+    "OPS-02": {
+      "A": "COO",
+      "R": [
+        "CTO",
+        "CIO"
+      ],
+      "C": [
+        "CISO"
+      ],
+      "I": [
+        "CRO"
+      ]
+    },
+    "OPS-03": {
+      "A": "COO",
+      "R": [
+        "CTO",
+        "CIO"
+      ],
+      "C": [
+        "CRO"
+      ],
+      "I": [
+        "CEO"
+      ]
+    },
+    "OPS-04": {
+      "A": "COO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "CISO"
+      ],
+      "I": [
+        "CIO"
+      ]
+    },
+    "OPS-05": {
+      "A": "COO",
+      "R": [
+        "CTO"
+      ],
+      "C": [
+        "CFO"
+      ],
+      "I": [
+        "CIO"
+      ]
+    }
+  }
+}

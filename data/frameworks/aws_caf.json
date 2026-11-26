@@ -1,0 +1,263 @@
+{
+  "id": "aws",
+  "name": "AWS Cloud Adoption Framework",
+  "short": "AWS CAF",
+  "source": "https://aws.amazon.com/cloud-adoption-framework/",
+  "group_label": "Perspective",
+  "last_reviewed": null,
+  "note": "Six perspectives and their capabilities as recorded by the curator; AWS revises the capability list between versions. Verify against the source.",
+  "dimensions": {
+    "phases": [
+      "Envision",
+      "Align",
+      "Launch",
+      "Scale"
+    ],
+    "transformation_domains": [
+      "Technology",
+      "Process",
+      "Organization",
+      "Product"
+    ]
+  },
+  "groups": {
+    "business": "Business",
+    "people": "People",
+    "governance": "Governance",
+    "platform": "Platform",
+    "security": "Security",
+    "operations": "Operations"
+  },
+  "elements": [
+    {
+      "id": "aws.business.strategy-management",
+      "name": "Strategy management",
+      "group": "business"
+    },
+    {
+      "id": "aws.business.portfolio-management",
+      "name": "Portfolio management",
+      "group": "business"
+    },
+    {
+      "id": "aws.business.innovation-management",
+      "name": "Innovation management",
+      "group": "business"
+    },
+    {
+      "id": "aws.business.product-management",
+      "name": "Product management",
+      "group": "business"
+    },
+    {
+      "id": "aws.business.strategic-partnership",
+      "name": "Strategic partnership",
+      "group": "business"
+    },
+    {
+      "id": "aws.business.data-monetization",
+      "name": "Data monetization",
+      "group": "business"
+    },
+    {
+      "id": "aws.business.business-insights",
+      "name": "Business insights",
+      "group": "business"
+    },
+    {
+      "id": "aws.business.data-science",
+      "name": "Data science",
+      "group": "business"
+    },
+    {
+      "id": "aws.people.culture-evolution",
+      "name": "Culture evolution",
+      "group": "people"
+    },
+    {
+      "id": "aws.people.transformational-leadership",
+      "name": "Transformational leadership",
+      "group": "people"
+    },
+    {
+      "id": "aws.people.cloud-fluency",
+      "name": "Cloud fluency",
+      "group": "people"
+    },
+    {
+      "id": "aws.people.workforce-transformation",
+      "name": "Workforce transformation",
+      "group": "people"
+    },
+    {
+      "id": "aws.people.change-acceleration",
+      "name": "Change acceleration",
+      "group": "people"
+    },
+    {
+      "id": "aws.people.organization-design",
+      "name": "Organization design",
+      "group": "people"
+    },
+    {
+      "id": "aws.governance.program-and-project-management",
+      "name": "Program and project management",
+      "group": "governance"
+    },
+    {
+      "id": "aws.governance.benefits-management",
+      "name": "Benefits management",
+      "group": "governance"
+    },
+    {
+      "id": "aws.governance.risk-management",
+      "name": "Risk management",
+      "group": "governance"
+    },
+    {
+      "id": "aws.governance.cloud-financial-management",
+      "name": "Cloud financial management",
+      "group": "governance"
+    },
+    {
+      "id": "aws.governance.application-portfolio-management",
+      "name": "Application portfolio management",
+      "group": "governance"
+    },
+    {
+      "id": "aws.governance.data-governance",
+      "name": "Data governance",
+      "group": "governance"
+    },
+    {
+      "id": "aws.governance.data-curation",
+      "name": "Data curation",
+      "group": "governance"
+    },
+    {
+      "id": "aws.platform.platform-architecture",
+      "name": "Platform architecture",
+      "group": "platform"
+    },
+    {
+      "id": "aws.platform.data-architecture",
+      "name": "Data architecture",
+      "group": "platform"
+    },
+    {
+      "id": "aws.platform.platform-engineering",
+      "name": "Platform engineering",
+      "group": "platform"
+    },
+    {
+      "id": "aws.platform.data-engineering",
+      "name": "Data engineering",
+      "group": "platform"
+    },
+    {
+      "id": "aws.platform.provisioning-and-orchestration",
+      "name": "Provisioning and orchestration",
+      "group": "platform"
+    },
+    {
+      "id": "aws.platform.modern-application-development",
+      "name": "Modern application development",
+      "group": "platform"
+    },
+    {
+      "id": "aws.platform.continuous-integration-and-continuous-delivery",
+      "name": "Continuous integration and continuous delivery",
+      "group": "platform"
+    },
+    {
+      "id": "aws.security.security-governance",
+      "name": "Security governance",
+      "group": "security"
+    },
+    {
+      "id": "aws.security.security-assurance",
+      "name": "Security assurance",
+      "group": "security"
+    },
+    {
+      "id": "aws.security.identity-and-access-management",
+      "name": "Identity and access management",
+      "group": "security"
+    },
+    {
+      "id": "aws.security.threat-detection",
+      "name": "Threat detection",
+      "group": "security"
+    },
+    {
+      "id": "aws.security.vulnerability-management",
+      "name": "Vulnerability management",
+      "group": "security"
+    },
+    {
+      "id": "aws.security.infrastructure-protection",
+      "name": "Infrastructure protection",
+      "group": "security"
+    },
+    {
+      "id": "aws.security.data-protection",
+      "name": "Data protection",
+      "group": "security"
+    },
+    {
+      "id": "aws.security.application-security",
+      "name": "Application security",
+      "group": "security"
+    },
+    {
+      "id": "aws.security.incident-response",
+      "name": "Incident response",
+      "group": "security"
+    },
+    {
+      "id": "aws.operations.observability",
+      "name": "Observability",
+      "group": "operations"
+    },
+    {
+      "id": "aws.operations.event-management",
+      "name": "Event management",
+      "group": "operations"
+    },
+    {
+      "id": "aws.operations.incident-and-problem-management",
+      "name": "Incident and problem management",
+      "group": "operations"
+    },
+    {
+      "id": "aws.operations.change-and-release-management",
+      "name": "Change and release management",
+      "group": "operations"
+    },
+    {
+      "id": "aws.operations.performance-and-capacity-management",
+      "name": "Performance and capacity management",
+      "group": "operations"
+    },
+    {
+      "id": "aws.operations.configuration-management",
+      "name": "Configuration management",
+      "group": "operations"
+    },
+    {
+      "id": "aws.operations.patch-management",
+      "name": "Patch management",
+      "group": "operations"
+    },
+    {
+      "id": "aws.operations.availability-and-continuity-management",
+      "name": "Availability and continuity management",
+      "group": "operations"
+    },
+    {
+      "id": "aws.operations.application-management",
+      "name": "Application management",
+      "group": "operations"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 960" width="1280" height="960" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<defs></defs>
+<rect width="1280" height="960" fill="#F8FAFC"/>
+<text x="28.0" y="38.0" font-size="22" fill="#0F172A" text-anchor="start" font-weight="700" >Crosswalk flow: three vendor frameworks onto one capability spine</text>
+<text x="28.0" y="60.0" font-size="12.5" fill="#64748B" text-anchor="start" font-weight="400" >Ribbon thickness = mapping weight (full = 1, partial = 0.5). Left: vendor groups. Right: Unified Capability Model domains.</text>
+<rect x="260.0" y="100.0" width="16.0" height="20.7" rx="0" fill="#0078D4" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="114.4" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >Azure · Strategy</text>
+<rect x="260.0" y="129.7" width="16.0" height="38.0" rx="0" fill="#0078D4" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="152.7" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >Azure · Plan</text>
+<rect x="260.0" y="176.7" width="16.0" height="17.3" rx="0" fill="#0078D4" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="189.3" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >Azure · Ready</text>
+<rect x="260.0" y="202.9" width="16.0" height="20.7" rx="0" fill="#0078D4" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="217.3" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >Azure · Adopt</text>
+<rect x="260.0" y="232.6" width="16.0" height="55.2" rx="0" fill="#0078D4" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="264.2" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >Azure · Govern</text>
+<rect x="260.0" y="296.8" width="16.0" height="24.2" rx="0" fill="#0078D4" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="312.9" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >Azure · Secure</text>
+<rect x="260.0" y="330.0" width="16.0" height="34.5" rx="0" fill="#0078D4" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="351.2" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >Azure · Manage</text>
+<rect x="260.0" y="373.5" width="16.0" height="55.2" rx="0" fill="#F59E0B" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="405.1" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >AWS · Business</text>
+<rect x="260.0" y="437.7" width="16.0" height="41.4" rx="0" fill="#F59E0B" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="462.4" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >AWS · People</text>
+<rect x="260.0" y="488.1" width="16.0" height="51.8" rx="0" fill="#F59E0B" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="518.0" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >AWS · Governance</text>
+<rect x="260.0" y="548.9" width="16.0" height="58.7" rx="0" fill="#F59E0B" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="582.2" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >AWS · Platform</text>
+<rect x="260.0" y="616.5" width="16.0" height="62.1" rx="0" fill="#F59E0B" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="651.6" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >AWS · Security</text>
+<rect x="260.0" y="687.7" width="16.0" height="62.1" rx="0" fill="#F59E0B" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="722.7" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >AWS · Operations</text>
+<rect x="260.0" y="758.8" width="16.0" height="17.3" rx="0" fill="#16A34A" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="771.4" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >Google · Learn</text>
+<rect x="260.0" y="785.0" width="16.0" height="24.2" rx="0" fill="#16A34A" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="801.1" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >Google · Lead</text>
+<rect x="260.0" y="818.2" width="16.0" height="48.3" rx="0" fill="#16A34A" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="846.3" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >Google · Scale</text>
+<rect x="260.0" y="875.5" width="16.0" height="34.5" rx="0" fill="#16A34A" stroke="none" stroke-width="1" opacity="1" />
+<text x="250.0" y="896.7" font-size="11.5" fill="#0F172A" text-anchor="end" font-weight="600" >Google · Secure</text>
+<rect x="1020.0" y="100.0" width="16.0" height="103.5" rx="0" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="1046.0" y="149.8" font-size="13" fill="#0F172A" text-anchor="start" font-weight="700" >Strategy &amp; Value</text>
+<text x="1046.0" y="165.8" font-size="10.5" fill="#64748B" text-anchor="start" font-weight="400" >4 capabilities · 15 weighted links</text>
+<rect x="1020.0" y="227.5" width="16.0" height="110.4" rx="0" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="1046.0" y="280.7" font-size="13" fill="#0F172A" text-anchor="start" font-weight="700" >Organization &amp; People</text>
+<text x="1046.0" y="296.7" font-size="10.5" fill="#64748B" text-anchor="start" font-weight="400" >5 capabilities · 16 weighted links</text>
+<rect x="1020.0" y="361.9" width="16.0" height="75.9" rx="0" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="1046.0" y="397.9" font-size="13" fill="#0F172A" text-anchor="start" font-weight="700" >Governance &amp; Risk</text>
+<text x="1046.0" y="413.9" font-size="10.5" fill="#64748B" text-anchor="start" font-weight="400" >5 capabilities · 11 weighted links</text>
+<rect x="1020.0" y="461.9" width="16.0" height="38.0" rx="0" fill="#CA8A04" stroke="none" stroke-width="1" opacity="1" />
+<text x="1046.0" y="478.8" font-size="13" fill="#0F172A" text-anchor="start" font-weight="700" >Financial Management</text>
+<text x="1046.0" y="494.8" font-size="10.5" fill="#64748B" text-anchor="start" font-weight="400" >2 capabilities · 6 weighted links</text>
+<rect x="1020.0" y="523.8" width="16.0" height="103.5" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="1046.0" y="573.6" font-size="13" fill="#0F172A" text-anchor="start" font-weight="700" >Platform &amp; Engineering</text>
+<text x="1046.0" y="589.6" font-size="10.5" fill="#64748B" text-anchor="start" font-weight="400" >6 capabilities · 15 weighted links</text>
+<rect x="1020.0" y="651.3" width="16.0" height="120.8" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="1046.0" y="709.7" font-size="13" fill="#0F172A" text-anchor="start" font-weight="700" >Security</text>
+<text x="1046.0" y="725.7" font-size="10.5" fill="#64748B" text-anchor="start" font-weight="400" >6 capabilities · 18 weighted links</text>
+<rect x="1020.0" y="796.1" width="16.0" height="113.9" rx="0" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="1046.0" y="851.1" font-size="13" fill="#0F172A" text-anchor="start" font-weight="700" >Operations &amp; Resilience</text>
+<text x="1046.0" y="867.1" font-size="10.5" fill="#64748B" text-anchor="start" font-weight="400" >5 capabilities · 16 weighted links</text>
+<path d="M276,100.0 C648.0,100.0 648.0,100.0 1020,100.0 L1020,120.7 C648.0,120.7 648.0,120.7 276,120.7 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,129.7 C648.0,129.7 648.0,120.7 1020,120.7 L1020,134.5 C648.0,134.5 648.0,143.5 276,143.5 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,143.5 C648.0,143.5 648.0,227.5 1020,227.5 L1020,248.2 C648.0,248.2 648.0,164.2 276,164.2 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,164.2 C648.0,164.2 648.0,361.9 1020,361.9 L1020,365.4 C648.0,365.4 648.0,167.7 276,167.7 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,176.7 C648.0,176.7 648.0,248.2 1020,248.2 L1020,255.1 C648.0,255.1 648.0,183.6 276,183.6 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,183.6 C648.0,183.6 648.0,523.8 1020,523.8 L1020,534.2 C648.0,534.2 648.0,193.9 276,193.9 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,202.9 C648.0,202.9 648.0,134.5 1020,134.5 L1020,141.4 C648.0,141.4 648.0,209.8 276,209.8 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,209.8 C648.0,209.8 648.0,534.2 1020,534.2 L1020,548.0 C648.0,548.0 648.0,223.6 276,223.6 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,232.6 C648.0,232.6 648.0,365.4 1020,365.4 L1020,386.1 C648.0,386.1 648.0,253.3 276,253.3 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,253.3 C648.0,253.3 648.0,461.9 1020,461.9 L1020,475.7 C648.0,475.7 648.0,267.1 276,267.1 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,267.1 C648.0,267.1 648.0,548.0 1020,548.0 L1020,554.9 C648.0,554.9 648.0,274.0 276,274.0 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,274.0 C648.0,274.0 648.0,651.3 1020,651.3 L1020,665.2 C648.0,665.2 648.0,287.8 276,287.8 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,296.8 C648.0,296.8 648.0,665.2 1020,665.2 L1020,689.3 C648.0,689.3 648.0,321.0 276,321.0 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,330.0 C648.0,330.0 648.0,475.7 1020,475.7 L1020,479.1 C648.0,479.1 648.0,333.4 276,333.4 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,333.4 C648.0,333.4 648.0,796.1 1020,796.1 L1020,827.2 C648.0,827.2 648.0,364.5 276,364.5 Z" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,373.5 C648.0,373.5 648.0,141.4 1020,141.4 L1020,189.7 C648.0,189.7 648.0,421.8 276,421.8 Z" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,421.8 C648.0,421.8 648.0,255.1 1020,255.1 L1020,262.0 C648.0,262.0 648.0,428.7 276,428.7 Z" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,437.7 C648.0,437.7 648.0,262.0 1020,262.0 L1020,303.4 C648.0,303.4 648.0,479.1 276,479.1 Z" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,488.1 C648.0,488.1 648.0,189.7 1020,189.7 L1020,196.6 C648.0,196.6 648.0,495.0 276,495.0 Z" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,495.0 C648.0,495.0 648.0,386.1 1020,386.1 L1020,420.6 C648.0,420.6 648.0,529.5 276,529.5 Z" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,529.5 C648.0,529.5 648.0,479.1 1020,479.1 L1020,489.5 C648.0,489.5 648.0,539.9 276,539.9 Z" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,548.9 C648.0,548.9 648.0,420.6 1020,420.6 L1020,424.1 C648.0,424.1 648.0,552.3 276,552.3 Z" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,552.3 C648.0,552.3 648.0,554.9 1020,554.9 L1020,610.1 C648.0,610.1 648.0,607.5 276,607.5 Z" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,616.5 C648.0,616.5 648.0,424.1 1020,424.1 L1020,431.0 C648.0,431.0 648.0,623.4 276,623.4 Z" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,623.4 C648.0,623.4 648.0,689.3 1020,689.3 L1020,744.5 C648.0,744.5 648.0,678.7 276,678.7 Z" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,687.7 C648.0,687.7 648.0,827.2 1020,827.2 L1020,889.3 C648.0,889.3 648.0,749.8 276,749.8 Z" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,758.8 C648.0,758.8 648.0,196.6 1020,196.6 L1020,200.1 C648.0,200.1 648.0,762.2 276,762.2 Z" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,762.2 C648.0,762.2 648.0,303.4 1020,303.4 L1020,317.2 C648.0,317.2 648.0,776.0 276,776.0 Z" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,785.0 C648.0,785.0 648.0,200.1 1020,200.1 L1020,203.5 C648.0,203.5 648.0,788.5 276,788.5 Z" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,788.5 C648.0,788.5 648.0,317.2 1020,317.2 L1020,337.9 C648.0,337.9 648.0,809.2 276,809.2 Z" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,818.2 C648.0,818.2 648.0,489.5 1020,489.5 L1020,499.8 C648.0,499.8 648.0,828.5 276,828.5 Z" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,828.5 C648.0,828.5 648.0,610.1 1020,610.1 L1020,627.3 C648.0,627.3 648.0,845.8 276,845.8 Z" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,845.8 C648.0,845.8 648.0,889.3 1020,889.3 L1020,910.0 C648.0,910.0 648.0,866.5 276,866.5 Z" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,875.5 C648.0,875.5 648.0,431.0 1020,431.0 L1020,437.9 C648.0,437.9 648.0,882.4 276,882.4 Z" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.42"/>
+<path d="M276,882.4 C648.0,882.4 648.0,744.5 1020,744.5 L1020,772.1 C648.0,772.1 648.0,910.0 276,910.0 Z" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.42"/>
+<text x="28.0" y="946.0" font-size="11.5" fill="#64748B" text-anchor="start" font-weight="400" >Azure CAF coverage of the spine: 72.7%  ·  AWS CAF coverage of the spine: 90.9%  ·  Google CAF coverage of the spine: 53.0%</text>
+</svg>

@@ -1,0 +1,284 @@
+{
+  "description": "Converts exported cloud metrics into maturity levels for machine-measurable capabilities. direction=higher: level = highest score whose bound <= value. direction=lower: level = highest score whose bound >= value.",
+  "rules": {
+    "FIN-02": {
+      "metric": "tag_coverage_pct",
+      "direction": "higher",
+      "unit": "% resources carrying mandatory cost tags",
+      "thresholds": [
+        [
+          0,
+          0
+        ],
+        [
+          50,
+          1
+        ],
+        [
+          70,
+          2
+        ],
+        [
+          85,
+          3
+        ],
+        [
+          95,
+          4
+        ],
+        [
+          99,
+          5
+        ]
+      ]
+    },
+    "OPS-04": {
+      "metric": "drift_resource_pct",
+      "direction": "lower",
+      "unit": "% resources drifted from IaC state",
+      "thresholds": [
+        [
+          100,
+          0
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    "SEC-02": {
+      "metric": "mfa_coverage_pct",
+      "direction": "higher",
+      "unit": "% human identities with phishing-resistant or standard MFA",
+      "thresholds": [
+        [
+          0,
+          0
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          80,
+          2
+        ],
+        [
+          92,
+          3
+        ],
+        [
+          98,
+          4
+        ],
+        [
+          100,
+          5
+        ]
+      ]
+    },
+    "SEC-05": {
+      "metric": "crit_vuln_mttr_days",
+      "direction": "lower",
+      "unit": "mean days to remediate critical vulnerabilities",
+      "thresholds": [
+        [
+          365,
+          0
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          30,
+          2
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    "OPS-03": {
+      "metric": "dr_test_age_days",
+      "direction": "lower",
+      "unit": "days since last successful DR test of tier-1 workloads",
+      "thresholds": [
+        [
+          10000,
+          0
+        ],
+        [
+          540,
+          1
+        ],
+        [
+          365,
+          2
+        ],
+        [
+          180,
+          3
+        ],
+        [
+          90,
+          4
+        ],
+        [
+          30,
+          5
+        ]
+      ]
+    },
+    "PLT-03": {
+      "metric": "iac_managed_pct",
+      "direction": "higher",
+      "unit": "% resources under IaC management",
+      "thresholds": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          40,
+          2
+        ],
+        [
+          65,
+          3
+        ],
+        [
+          85,
+          4
+        ],
+        [
+          95,
+          5
+        ]
+      ]
+    },
+    "PLT-01": {
+      "metric": "guardrail_compliance_pct",
+      "direction": "higher",
+      "unit": "% accounts/subscriptions/projects compliant with baseline guardrails",
+      "thresholds": [
+        [
+          0,
+          0
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          75,
+          2
+        ],
+        [
+          88,
+          3
+        ],
+        [
+          95,
+          4
+        ],
+        [
+          99,
+          5
+        ]
+      ]
+    },
+    "OPS-05": {
+      "metric": "quota_headroom_min_pct",
+      "direction": "higher",
+      "unit": "minimum quota headroom % across tier-1 services",
+      "thresholds": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          30,
+          4
+        ],
+        [
+          40,
+          5
+        ]
+      ]
+    },
+    "SEC-04": {
+      "metric": "mttd_hours",
+      "direction": "lower",
+      "unit": "mean hours to detect a confirmed security event",
+      "thresholds": [
+        [
+          720,
+          0
+        ],
+        [
+          168,
+          1
+        ],
+        [
+          72,
+          2
+        ],
+        [
+          24,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ]
+    }
+  }
+}

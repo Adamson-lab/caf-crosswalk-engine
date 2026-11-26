@@ -1,0 +1,976 @@
+{
+  "version": "1.0.0",
+  "description": "Unified Capability Model: the neutral spine that the three vendor frameworks are mapped onto. Mapping strength: full = element substantially covers the capability; partial = element touches it.",
+  "domains": {
+    "STR": "Strategy & Value",
+    "ORG": "Organization & People",
+    "GOV": "Governance & Risk",
+    "FIN": "Financial Management",
+    "PLT": "Platform & Engineering",
+    "SEC": "Security",
+    "OPS": "Operations & Resilience"
+  },
+  "capabilities": [
+    {
+      "id": "STR-01",
+      "name": "Business case and outcomes",
+      "domain": "STR",
+      "deps": [],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.strategy.motivations",
+            "azure.strategy.outcomes",
+            "azure.strategy.business-justification"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.business.strategy-management"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.lead.executive-sponsorship"
+          ]
+        }
+      }
+    },
+    {
+      "id": "STR-02",
+      "name": "Portfolio rationalization and migration strategy",
+      "domain": "STR",
+      "deps": [
+        "STR-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.plan.digital-estate",
+            "azure.plan.adoption-plan"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.business.portfolio-management",
+            "aws.governance.application-portfolio-management"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "STR-03",
+      "name": "Innovation and product management",
+      "domain": "STR",
+      "deps": [
+        "STR-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.adopt.innovate"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.business.innovation-management",
+            "aws.business.product-management"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.learn.hands-on-experimentation"
+          ]
+        }
+      }
+    },
+    {
+      "id": "STR-04",
+      "name": "Data and AI value realization",
+      "domain": "STR",
+      "deps": [
+        "STR-01",
+        "PLT-04"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.business.data-monetization",
+            "aws.business.business-insights",
+            "aws.business.data-science"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "ORG-01",
+      "name": "Executive sponsorship and transformational leadership",
+      "domain": "ORG",
+      "deps": [],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": [
+            "azure.plan.organizational-alignment"
+          ]
+        },
+        "aws": {
+          "full": [
+            "aws.people.transformational-leadership"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [
+            "gcp.lead.executive-sponsorship"
+          ],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "ORG-02",
+      "name": "Cloud operating model and organization design",
+      "domain": "ORG",
+      "deps": [
+        "ORG-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.ready.operating-model",
+            "azure.plan.organizational-alignment"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.people.organization-design"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [
+            "gcp.lead.cross-functional-teams"
+          ],
+          "partial": [
+            "gcp.lead.team-autonomy"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ORG-03",
+      "name": "Skills and cloud fluency",
+      "domain": "ORG",
+      "deps": [
+        "ORG-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.plan.skills-readiness"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.people.cloud-fluency",
+            "aws.people.workforce-transformation"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [
+            "gcp.learn.skills-programs"
+          ],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "ORG-04",
+      "name": "Change management and culture",
+      "domain": "ORG",
+      "deps": [
+        "ORG-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": [
+            "azure.plan.organizational-alignment"
+          ]
+        },
+        "aws": {
+          "full": [
+            "aws.people.culture-evolution",
+            "aws.people.change-acceleration"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.lead.team-autonomy"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ORG-05",
+      "name": "Partner and vendor strategy",
+      "domain": "ORG",
+      "deps": [
+        "STR-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.business.strategic-partnership"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [
+            "gcp.learn.partner-ecosystem"
+          ],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "GOV-01",
+      "name": "Cloud governance and policy framework",
+      "domain": "GOV",
+      "deps": [
+        "ORG-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.govern.benchmark-and-foundation",
+            "azure.govern.resource-consistency"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [],
+          "partial": [
+            "aws.platform.platform-architecture"
+          ]
+        },
+        "gcp": {
+          "full": [],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "GOV-02",
+      "name": "Risk and compliance management",
+      "domain": "GOV",
+      "deps": [
+        "GOV-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": [
+            "azure.govern.benchmark-and-foundation",
+            "azure.govern.security-baseline"
+          ]
+        },
+        "aws": {
+          "full": [
+            "aws.governance.risk-management",
+            "aws.security.security-assurance"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.secure.posture-detection-response"
+          ]
+        }
+      }
+    },
+    {
+      "id": "GOV-03",
+      "name": "Program and benefits management",
+      "domain": "GOV",
+      "deps": [
+        "STR-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": [
+            "azure.plan.adoption-plan"
+          ]
+        },
+        "aws": {
+          "full": [
+            "aws.governance.program-and-project-management",
+            "aws.governance.benefits-management"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "GOV-04",
+      "name": "Data governance and curation",
+      "domain": "GOV",
+      "deps": [
+        "GOV-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.governance.data-governance",
+            "aws.governance.data-curation"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.secure.data-protection"
+          ]
+        }
+      }
+    },
+    {
+      "id": "GOV-05",
+      "name": "Third-party concentration risk and exit strategy",
+      "domain": "GOV",
+      "deps": [
+        "GOV-02",
+        "ORG-05"
+      ],
+      "origin": "regulatory-extension",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": []
+        },
+        "aws": {
+          "full": [],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "FIN-01",
+      "name": "Cloud financial management (FinOps)",
+      "domain": "FIN",
+      "deps": [
+        "GOV-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.govern.cost-management"
+          ],
+          "partial": [
+            "azure.manage.business-commitments"
+          ]
+        },
+        "aws": {
+          "full": [
+            "aws.governance.cloud-financial-management"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [
+            "gcp.scale.cost-optimization"
+          ],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "FIN-02",
+      "name": "Cost allocation, tagging and showback",
+      "domain": "FIN",
+      "deps": [
+        "PLT-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": [
+            "azure.govern.resource-consistency",
+            "azure.govern.cost-management"
+          ]
+        },
+        "aws": {
+          "full": [],
+          "partial": [
+            "aws.governance.cloud-financial-management"
+          ]
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.scale.cost-optimization"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PLT-01",
+      "name": "Landing zone and platform architecture",
+      "domain": "PLT",
+      "deps": [
+        "GOV-01",
+        "SEC-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.ready.landing-zone"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.platform.platform-architecture"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.scale.automation-iac"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PLT-02",
+      "name": "Network and connectivity foundation",
+      "domain": "PLT",
+      "deps": [
+        "PLT-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": [
+            "azure.ready.landing-zone"
+          ]
+        },
+        "aws": {
+          "full": [],
+          "partial": [
+            "aws.platform.platform-architecture"
+          ]
+        },
+        "gcp": {
+          "full": [],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "PLT-03",
+      "name": "Provisioning, IaC and account vending",
+      "domain": "PLT",
+      "deps": [
+        "PLT-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.govern.deployment-acceleration"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.platform.provisioning-and-orchestration",
+            "aws.platform.platform-engineering"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [
+            "gcp.scale.automation-iac"
+          ],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "PLT-04",
+      "name": "Data platform and engineering",
+      "domain": "PLT",
+      "deps": [
+        "PLT-01",
+        "GOV-04"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": [
+            "azure.adopt.innovate"
+          ]
+        },
+        "aws": {
+          "full": [
+            "aws.platform.data-architecture",
+            "aws.platform.data-engineering"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "PLT-05",
+      "name": "CI/CD and modern application development",
+      "domain": "PLT",
+      "deps": [
+        "PLT-03"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": [
+            "azure.adopt.innovate"
+          ]
+        },
+        "aws": {
+          "full": [
+            "aws.platform.modern-application-development",
+            "aws.platform.continuous-integration-and-continuous-delivery"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.scale.managed-services"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PLT-06",
+      "name": "Migration and modernization factory",
+      "domain": "PLT",
+      "deps": [
+        "PLT-01",
+        "STR-02"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.adopt.migrate"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [],
+          "partial": [
+            "aws.platform.modern-application-development"
+          ]
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.scale.managed-services"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SEC-01",
+      "name": "Security governance and architecture",
+      "domain": "SEC",
+      "deps": [
+        "GOV-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.secure.zero-trust"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.security.security-governance"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.secure.identity-least-privilege"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SEC-02",
+      "name": "Identity and access management",
+      "domain": "SEC",
+      "deps": [
+        "SEC-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.govern.identity-baseline"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.security.identity-and-access-management"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [
+            "gcp.secure.identity-least-privilege"
+          ],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "SEC-03",
+      "name": "Data protection and key management",
+      "domain": "SEC",
+      "deps": [
+        "SEC-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.secure.protect-data"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.security.data-protection"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [
+            "gcp.secure.data-protection"
+          ],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "SEC-04",
+      "name": "Threat detection and incident response",
+      "domain": "SEC",
+      "deps": [
+        "SEC-02"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.secure.detect-respond"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.security.threat-detection",
+            "aws.security.incident-response"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [
+            "gcp.secure.posture-detection-response"
+          ],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "SEC-05",
+      "name": "Vulnerability and posture management",
+      "domain": "SEC",
+      "deps": [
+        "SEC-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.govern.security-baseline"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.security.vulnerability-management",
+            "aws.security.infrastructure-protection"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.secure.posture-detection-response"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SEC-06",
+      "name": "Application and supply-chain security",
+      "domain": "SEC",
+      "deps": [
+        "PLT-05"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": [
+            "azure.secure.zero-trust"
+          ]
+        },
+        "aws": {
+          "full": [
+            "aws.security.application-security"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "OPS-01",
+      "name": "Observability and event management",
+      "domain": "OPS",
+      "deps": [
+        "PLT-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.manage.operations-baseline"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.operations.observability",
+            "aws.operations.event-management"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.scale.reliability-sre"
+          ]
+        }
+      }
+    },
+    {
+      "id": "OPS-02",
+      "name": "Incident, problem and change management",
+      "domain": "OPS",
+      "deps": [
+        "OPS-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [],
+          "partial": [
+            "azure.manage.platform-operations"
+          ]
+        },
+        "aws": {
+          "full": [
+            "aws.operations.incident-and-problem-management",
+            "aws.operations.change-and-release-management"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.scale.reliability-sre"
+          ]
+        }
+      }
+    },
+    {
+      "id": "OPS-03",
+      "name": "Resilience, disaster recovery and continuity",
+      "domain": "OPS",
+      "deps": [
+        "PLT-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.manage.business-commitments"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.operations.availability-and-continuity-management"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [
+            "gcp.scale.reliability-sre"
+          ],
+          "partial": []
+        }
+      }
+    },
+    {
+      "id": "OPS-04",
+      "name": "Configuration, patch and drift management",
+      "domain": "OPS",
+      "deps": [
+        "PLT-03"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.manage.platform-operations"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.operations.configuration-management",
+            "aws.operations.patch-management"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.scale.automation-iac"
+          ]
+        }
+      }
+    },
+    {
+      "id": "OPS-05",
+      "name": "Performance, capacity and quota management",
+      "domain": "OPS",
+      "deps": [
+        "OPS-01"
+      ],
+      "origin": "framework",
+      "maps": {
+        "azure": {
+          "full": [
+            "azure.manage.workload-operations"
+          ],
+          "partial": []
+        },
+        "aws": {
+          "full": [
+            "aws.operations.performance-and-capacity-management",
+            "aws.operations.application-management"
+          ],
+          "partial": []
+        },
+        "gcp": {
+          "full": [],
+          "partial": [
+            "gcp.scale.managed-services"
+          ]
+        }
+      }
+    }
+  ]
+}

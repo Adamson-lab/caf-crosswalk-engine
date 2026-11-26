@@ -1,0 +1,18 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy: { matrix: { python: ["3.11", "3.12"] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ matrix.python }}" }
+      - name: Validate crosswalk (orphans, cycles, RACI, references)
+        run: python -m caf_crosswalk validate
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Regenerate diagrams, scorecards, docs
+        run: python -m caf_crosswalk diagrams && python -m caf_crosswalk report
+      - name: Committed artefacts must match the data
+        run: git diff --exit-code -- docs out

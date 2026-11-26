@@ -1,0 +1,89 @@
+{
+  "id": "gcp",
+  "name": "Google Cloud Adoption Framework",
+  "short": "Google CAF",
+  "source": "https://cloud.google.com/adoption-framework",
+  "group_label": "Theme",
+  "last_reviewed": null,
+  "note": "Google structures adoption as four themes (Learn, Lead, Scale, Secure) assessed across Tactical, Strategic and Transformational maturity phases. The sub-topics below are the curator's decomposition of each theme, not Google's official taxonomy.",
+  "dimensions": {
+    "maturity_phases": [
+      "Tactical",
+      "Strategic",
+      "Transformational"
+    ]
+  },
+  "groups": {
+    "learn": "Learn",
+    "lead": "Lead",
+    "scale": "Scale",
+    "secure": "Secure"
+  },
+  "elements": [
+    {
+      "id": "gcp.learn.skills-programs",
+      "name": "Skills and training programs",
+      "group": "learn"
+    },
+    {
+      "id": "gcp.learn.partner-ecosystem",
+      "name": "Partner ecosystem",
+      "group": "learn"
+    },
+    {
+      "id": "gcp.learn.hands-on-experimentation",
+      "name": "Hands-on experimentation",
+      "group": "learn"
+    },
+    {
+      "id": "gcp.lead.executive-sponsorship",
+      "name": "Executive sponsorship and mandate",
+      "group": "lead"
+    },
+    {
+      "id": "gcp.lead.cross-functional-teams",
+      "name": "Cross-functional teams",
+      "group": "lead"
+    },
+    {
+      "id": "gcp.lead.team-autonomy",
+      "name": "Team autonomy and self-service",
+      "group": "lead"
+    },
+    {
+      "id": "gcp.scale.automation-iac",
+      "name": "Automation and infrastructure as code",
+      "group": "scale"
+    },
+    {
+      "id": "gcp.scale.managed-services",
+      "name": "Managed, cloud-native services",
+      "group": "scale"
+    },
+    {
+      "id": "gcp.scale.reliability-sre",
+      "name": "Reliability engineering",
+      "group": "scale"
+    },
+    {
+      "id": "gcp.scale.cost-optimization",
+      "name": "Cost optimization",
+      "group": "scale"
+    },
+    {
+      "id": "gcp.secure.identity-least-privilege",
+      "name": "Identity and least privilege",
+      "group": "secure"
+    },
+    {
+      "id": "gcp.secure.data-protection",
+      "name": "Data protection",
+      "group": "secure"
+    },
+    {
+      "id": "gcp.secure.posture-detection-response",
+      "name": "Posture, detection and response",
+      "group": "secure"
+    }
+  ]
+}

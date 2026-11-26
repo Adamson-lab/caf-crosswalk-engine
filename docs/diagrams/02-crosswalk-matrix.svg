@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 961" width="1130" height="961" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#FEF2F2"/><line x1="0" y1="0" x2="0" y2="6" stroke="#DC2626" stroke-width="1.6" opacity=".55"/></pattern></defs>
+<rect width="1130" height="961" fill="#F8FAFC"/>
+<text x="28.0" y="38.0" font-size="22" fill="#0F172A" text-anchor="start" font-weight="700" >Crosswalk matrix: where each framework speaks, and where it is silent</text>
+<text x="28.0" y="60.0" font-size="12.5" fill="#64748B" text-anchor="start" font-weight="400" >Solid = at least one full mapping · pale = partial only · hatched = native gap (framework has no concept) · F = full, P = partial element count</text>
+<rect x="500.0" y="84.0" width="154.0" height="26.0" rx="4" fill="#0078D4" stroke="none" stroke-width="1" opacity="1" />
+<text x="577.0" y="102.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="700" >Azure CAF</text>
+<rect x="670.0" y="84.0" width="154.0" height="26.0" rx="4" fill="#F59E0B" stroke="none" stroke-width="1" opacity="1" />
+<text x="747.0" y="102.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="700" >AWS CAF</text>
+<rect x="840.0" y="84.0" width="154.0" height="26.0" rx="4" fill="#16A34A" stroke="none" stroke-width="1" opacity="1" />
+<text x="917.0" y="102.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="700" >Google CAF</text>
+<text x="28.0" y="102.0" font-size="12" fill="#64748B" text-anchor="start" font-weight="700" >Unified capability</text>
+<text x="1012.0" y="102.0" font-size="12" fill="#64748B" text-anchor="start" font-weight="700" >Origin</text>
+<rect x="28.0" y="120.0" width="5.0" height="17.0" rx="0" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="133.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >STR-01</text>
+<text x="100.0" y="133.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Business case and outcomes</text>
+<rect x="500.0" y="120.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="133.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×3  P×0</text>
+<rect x="670.0" y="120.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="133.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="840.0" y="120.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="133.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="141.0" width="5.0" height="17.0" rx="0" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="154.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >STR-02</text>
+<text x="100.0" y="154.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Portfolio rationalization and migration strategy</text>
+<rect x="500.0" y="141.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="154.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="670.0" y="141.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="154.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="141.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="917.0" y="154.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<rect x="28.0" y="162.0" width="5.0" height="17.0" rx="0" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="175.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >STR-03</text>
+<text x="100.0" y="175.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Innovation and product management</text>
+<rect x="500.0" y="162.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="175.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="162.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="175.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="162.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="175.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="183.0" width="5.0" height="17.0" rx="0" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="196.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >STR-04</text>
+<text x="100.0" y="196.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Data and AI value realization</text>
+<rect x="500.0" y="183.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="577.0" y="196.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<rect x="670.0" y="183.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="196.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×3  P×0</text>
+<rect x="840.0" y="183.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="917.0" y="196.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<line x1="28.0" y1="201.0" x2="1102.0" y2="201.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="204.0" width="5.0" height="17.0" rx="0" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="217.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-01</text>
+<text x="100.0" y="217.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Executive sponsorship and transformational leadersh…</text>
+<rect x="500.0" y="204.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="577.0" y="217.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="670.0" y="204.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="217.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="840.0" y="204.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="917.0" y="217.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="28.0" y="225.0" width="5.0" height="17.0" rx="0" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="238.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-02</text>
+<text x="100.0" y="238.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Cloud operating model and organization design</text>
+<rect x="500.0" y="225.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="238.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="670.0" y="225.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="238.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="840.0" y="225.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="917.0" y="238.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×1</text>
+<rect x="28.0" y="246.0" width="5.0" height="17.0" rx="0" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="259.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-03</text>
+<text x="100.0" y="259.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Skills and cloud fluency</text>
+<rect x="500.0" y="246.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="259.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="246.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="259.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="246.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="917.0" y="259.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="28.0" y="267.0" width="5.0" height="17.0" rx="0" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="280.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-04</text>
+<text x="100.0" y="280.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Change management and culture</text>
+<rect x="500.0" y="267.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="577.0" y="280.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="670.0" y="267.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="280.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="267.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="280.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="288.0" width="5.0" height="17.0" rx="0" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="301.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-05</text>
+<text x="100.0" y="301.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Partner and vendor strategy</text>
+<rect x="500.0" y="288.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="577.0" y="301.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<rect x="670.0" y="288.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="301.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="840.0" y="288.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="917.0" y="301.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<line x1="28.0" y1="306.0" x2="1102.0" y2="306.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="309.0" width="5.0" height="17.0" rx="0" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="322.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-01</text>
+<text x="100.0" y="322.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Cloud governance and policy framework</text>
+<rect x="500.0" y="309.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="322.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="670.0" y="309.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="747.0" y="322.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="840.0" y="309.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="917.0" y="322.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<rect x="28.0" y="330.0" width="5.0" height="17.0" rx="0" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="343.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-02</text>
+<text x="100.0" y="343.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Risk and compliance management</text>
+<rect x="500.0" y="330.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="577.0" y="343.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×2</text>
+<rect x="670.0" y="330.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="343.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="330.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="343.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="351.0" width="5.0" height="17.0" rx="0" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="364.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-03</text>
+<text x="100.0" y="364.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Program and benefits management</text>
+<rect x="500.0" y="351.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="577.0" y="364.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="670.0" y="351.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="364.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="351.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="917.0" y="364.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<rect x="28.0" y="372.0" width="5.0" height="17.0" rx="0" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="385.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-04</text>
+<text x="100.0" y="385.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Data governance and curation</text>
+<rect x="500.0" y="372.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="577.0" y="385.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<rect x="670.0" y="372.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="385.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="372.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="385.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="393.0" width="5.0" height="17.0" rx="0" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="406.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-05</text>
+<text x="100.0" y="406.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Third-party concentration risk and exit strategy</text>
+<rect x="500.0" y="393.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="577.0" y="406.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<rect x="670.0" y="393.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="747.0" y="406.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<rect x="840.0" y="393.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="917.0" y="406.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<rect x="1008.0" y="394.0" width="96.0" height="15.0" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1" opacity="1" />
+<text x="1056.0" y="406.0" font-size="10" fill="#92400E" text-anchor="middle" font-weight="700" >regulatory</text>
+<line x1="28.0" y1="411.0" x2="1102.0" y2="411.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="414.0" width="5.0" height="17.0" rx="0" fill="#CA8A04" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="427.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >FIN-01</text>
+<text x="100.0" y="427.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Cloud financial management (FinOps)</text>
+<rect x="500.0" y="414.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="427.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×1</text>
+<rect x="670.0" y="414.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="427.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="840.0" y="414.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="917.0" y="427.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="28.0" y="435.0" width="5.0" height="17.0" rx="0" fill="#CA8A04" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="448.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >FIN-02</text>
+<text x="100.0" y="448.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Cost allocation, tagging and showback</text>
+<rect x="500.0" y="435.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="577.0" y="448.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×2</text>
+<rect x="670.0" y="435.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="747.0" y="448.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="840.0" y="435.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="448.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<line x1="28.0" y1="453.0" x2="1102.0" y2="453.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="456.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="469.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-01</text>
+<text x="100.0" y="469.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Landing zone and platform architecture</text>
+<rect x="500.0" y="456.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="469.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="456.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="469.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="840.0" y="456.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="469.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="477.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="490.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-02</text>
+<text x="100.0" y="490.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Network and connectivity foundation</text>
+<rect x="500.0" y="477.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="577.0" y="490.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="670.0" y="477.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="747.0" y="490.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="840.0" y="477.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="917.0" y="490.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<rect x="28.0" y="498.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="511.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-03</text>
+<text x="100.0" y="511.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Provisioning, IaC and account vending</text>
+<rect x="500.0" y="498.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="511.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="498.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="511.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="498.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="917.0" y="511.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="28.0" y="519.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="532.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-04</text>
+<text x="100.0" y="532.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Data platform and engineering</text>
+<rect x="500.0" y="519.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="577.0" y="532.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="670.0" y="519.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="532.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="519.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="917.0" y="532.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<rect x="28.0" y="540.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="553.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-05</text>
+<text x="100.0" y="553.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >CI/CD and modern application development</text>
+<rect x="500.0" y="540.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="577.0" y="553.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="670.0" y="540.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="553.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="540.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="553.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="561.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="574.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-06</text>
+<text x="100.0" y="574.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Migration and modernization factory</text>
+<rect x="500.0" y="561.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="574.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="561.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="747.0" y="574.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="840.0" y="561.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="574.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<line x1="28.0" y1="579.0" x2="1102.0" y2="579.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="582.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="595.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-01</text>
+<text x="100.0" y="595.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Security governance and architecture</text>
+<rect x="500.0" y="582.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="595.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="582.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="595.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="840.0" y="582.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="595.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="603.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="616.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-02</text>
+<text x="100.0" y="616.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Identity and access management</text>
+<rect x="500.0" y="603.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="616.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="603.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="616.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="840.0" y="603.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="917.0" y="616.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="28.0" y="624.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="637.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-03</text>
+<text x="100.0" y="637.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Data protection and key management</text>
+<rect x="500.0" y="624.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="637.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="624.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="637.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="840.0" y="624.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="917.0" y="637.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="28.0" y="645.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="658.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-04</text>
+<text x="100.0" y="658.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Threat detection and incident response</text>
+<rect x="500.0" y="645.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="658.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="645.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="658.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="645.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="917.0" y="658.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="28.0" y="666.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="679.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-05</text>
+<text x="100.0" y="679.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Vulnerability and posture management</text>
+<rect x="500.0" y="666.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="679.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="666.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="679.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="666.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="679.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="687.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="700.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-06</text>
+<text x="100.0" y="700.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Application and supply-chain security</text>
+<rect x="500.0" y="687.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="577.0" y="700.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="670.0" y="687.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="700.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="840.0" y="687.0" width="154.0" height="17.0" rx="3" fill="url(#hatch)" stroke="#DC2626" stroke-width="0.8" opacity="1" />
+<text x="917.0" y="700.0" font-size="10.5" fill="#991B1B" text-anchor="middle" font-weight="600" >native gap</text>
+<line x1="28.0" y1="705.0" x2="1102.0" y2="705.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="708.0" width="5.0" height="17.0" rx="0" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="721.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-01</text>
+<text x="100.0" y="721.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Observability and event management</text>
+<rect x="500.0" y="708.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="721.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="708.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="721.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="708.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="721.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="729.0" width="5.0" height="17.0" rx="0" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="742.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-02</text>
+<text x="100.0" y="742.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Incident, problem and change management</text>
+<rect x="500.0" y="729.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="577.0" y="742.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="670.0" y="729.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="742.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="729.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="742.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="750.0" width="5.0" height="17.0" rx="0" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="763.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-03</text>
+<text x="100.0" y="763.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Resilience, disaster recovery and continuity</text>
+<rect x="500.0" y="750.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="763.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="750.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="763.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="840.0" y="750.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="917.0" y="763.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="28.0" y="771.0" width="5.0" height="17.0" rx="0" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="784.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-04</text>
+<text x="100.0" y="784.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Configuration, patch and drift management</text>
+<rect x="500.0" y="771.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="784.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="771.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="784.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="771.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="784.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<rect x="28.0" y="792.0" width="5.0" height="17.0" rx="0" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="805.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-05</text>
+<text x="100.0" y="805.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Performance, capacity and quota management</text>
+<rect x="500.0" y="792.0" width="154.0" height="17.0" rx="3" fill="#0078D4" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="577.0" y="805.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×1  P×0</text>
+<rect x="670.0" y="792.0" width="154.0" height="17.0" rx="3" fill="#F59E0B" stroke="none" stroke-width="1" opacity="0.85" />
+<text x="747.0" y="805.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600" >F×2  P×0</text>
+<rect x="840.0" y="792.0" width="154.0" height="17.0" rx="3" fill="#16A34A" stroke="none" stroke-width="1" opacity="0.28" />
+<text x="917.0" y="805.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="600" >F×0  P×1</text>
+<text x="500.0" y="833.0" font-size="14" fill="#0078D4" text-anchor="start" font-weight="700" >72.7% coverage</text>
+<text x="500.0" y="851.0" font-size="10.5" fill="#64748B" text-anchor="start" font-weight="400" >19 full · 10 partial · 4 gaps</text>
+<rect x="500.0" y="861.0" width="154.0" height="8.0" rx="4" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<rect x="500.0" y="861.0" width="112.0" height="8.0" rx="4" fill="#0078D4" stroke="none" stroke-width="1" opacity="1" />
+<text x="670.0" y="833.0" font-size="14" fill="#F59E0B" text-anchor="start" font-weight="700" >90.9% coverage</text>
+<text x="670.0" y="851.0" font-size="10.5" fill="#64748B" text-anchor="start" font-weight="400" >28 full · 4 partial · 1 gaps</text>
+<rect x="670.0" y="861.0" width="154.0" height="8.0" rx="4" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<rect x="670.0" y="861.0" width="140.0" height="8.0" rx="4" fill="#F59E0B" stroke="none" stroke-width="1" opacity="1" />
+<text x="840.0" y="833.0" font-size="14" fill="#16A34A" text-anchor="start" font-weight="700" >53.0% coverage</text>
+<text x="840.0" y="851.0" font-size="10.5" fill="#64748B" text-anchor="start" font-weight="400" >10 full · 15 partial · 8 gaps</text>
+<rect x="840.0" y="861.0" width="154.0" height="8.0" rx="4" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<rect x="840.0" y="861.0" width="81.6" height="8.0" rx="4" fill="#16A34A" stroke="none" stroke-width="1" opacity="1" />
+<text x="28.0" y="841.0" font-size="12.5" fill="#0F172A" text-anchor="start" font-weight="700" >Coverage of the 33-capability spine</text>
+<text x="28.0" y="895.0" font-size="11" fill="#64748B" text-anchor="start" font-weight="400" >Gaps are findings, not defects: they show where one vendor&#x27;s framework alone leaves an executive blind.</text>
+</svg>

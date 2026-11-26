@@ -1,0 +1,140 @@
+{
+  "id": "azure",
+  "name": "Microsoft Cloud Adoption Framework for Azure",
+  "short": "Azure CAF",
+  "source": "https://learn.microsoft.com/azure/cloud-adoption-framework/",
+  "group_label": "Methodology",
+  "last_reviewed": null,
+  "note": "Elements are a curated decomposition of the published methodologies (Strategy, Plan, Ready, Adopt, Govern, Secure, Manage). Verify against the source before external publication.",
+  "groups": {
+    "strategy": "Strategy",
+    "plan": "Plan",
+    "ready": "Ready",
+    "adopt": "Adopt",
+    "govern": "Govern",
+    "secure": "Secure",
+    "manage": "Manage"
+  },
+  "elements": [
+    {
+      "id": "azure.strategy.motivations",
+      "name": "Define motivations",
+      "group": "strategy"
+    },
+    {
+      "id": "azure.strategy.outcomes",
+      "name": "Document business outcomes",
+      "group": "strategy"
+    },
+    {
+      "id": "azure.strategy.business-justification",
+      "name": "Develop business justification",
+      "group": "strategy"
+    },
+    {
+      "id": "azure.plan.digital-estate",
+      "name": "Understand the digital estate",
+      "group": "plan"
+    },
+    {
+      "id": "azure.plan.organizational-alignment",
+      "name": "Align organization",
+      "group": "plan"
+    },
+    {
+      "id": "azure.plan.skills-readiness",
+      "name": "Skills readiness plan",
+      "group": "plan"
+    },
+    {
+      "id": "azure.plan.adoption-plan",
+      "name": "Cloud adoption plan",
+      "group": "plan"
+    },
+    {
+      "id": "azure.ready.operating-model",
+      "name": "Cloud operating model and team structure",
+      "group": "ready"
+    },
+    {
+      "id": "azure.ready.landing-zone",
+      "name": "Landing zone",
+      "group": "ready"
+    },
+    {
+      "id": "azure.adopt.migrate",
+      "name": "Migrate",
+      "group": "adopt"
+    },
+    {
+      "id": "azure.adopt.innovate",
+      "name": "Innovate and modernize",
+      "group": "adopt"
+    },
+    {
+      "id": "azure.govern.benchmark-and-foundation",
+      "name": "Governance benchmark and foundation",
+      "group": "govern"
+    },
+    {
+      "id": "azure.govern.cost-management",
+      "name": "Cost management discipline",
+      "group": "govern"
+    },
+    {
+      "id": "azure.govern.security-baseline",
+      "name": "Security baseline discipline",
+      "group": "govern"
+    },
+    {
+      "id": "azure.govern.resource-consistency",
+      "name": "Resource consistency discipline",
+      "group": "govern"
+    },
+    {
+      "id": "azure.govern.identity-baseline",
+      "name": "Identity baseline discipline",
+      "group": "govern"
+    },
+    {
+      "id": "azure.govern.deployment-acceleration",
+      "name": "Deployment acceleration discipline",
+      "group": "govern"
+    },
+    {
+      "id": "azure.secure.zero-trust",
+      "name": "Security strategy and Zero Trust",
+      "group": "secure"
+    },
+    {
+      "id": "azure.secure.protect-data",
+      "name": "Protect data and assets",
+      "group": "secure"
+    },
+    {
+      "id": "azure.secure.detect-respond",
+      "name": "Detect and respond",
+      "group": "secure"
+    },
+    {
+      "id": "azure.manage.operations-baseline",
+      "name": "Operations baseline",
+      "group": "manage"
+    },
+    {
+      "id": "azure.manage.business-commitments",
+      "name": "Business commitments (SLA, continuity)",
+      "group": "manage"
+    },
+    {
+      "id": "azure.manage.platform-operations",
+      "name": "Platform operations",
+      "group": "manage"
+    },
+    {
+      "id": "azure.manage.workload-operations",
+      "name": "Workload operations",
+      "group": "manage"
+    }
+  ]
+}

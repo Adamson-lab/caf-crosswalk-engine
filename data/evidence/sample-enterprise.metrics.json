@@ -1,0 +1,14 @@
+{
+  "collected_by": "synthetic-fixture",
+  "metrics": {
+    "tag_coverage_pct": 84,
+    "drift_resource_pct": 9,
+    "mfa_coverage_pct": 94,
+    "crit_vuln_mttr_days": 11,
+    "dr_test_age_days": 130,
+    "iac_managed_pct": 79,
+    "guardrail_compliance_pct": 90,
+    "quota_headroom_min_pct": 16,
+    "mttd_hours": 9
+  }
+}

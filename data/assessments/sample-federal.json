@@ -1,0 +1,141 @@
+{
+  "org": "Sample Federal Agency (synthetic)",
+  "slug": "sample-federal",
+  "sector": "federal",
+  "synthetic": true,
+  "scale": "0 none, 1 ad hoc, 2 repeatable, 3 defined, 4 managed, 5 optimizing",
+  "scores": {
+    "STR-01": {
+      "current": 2,
+      "target": 3
+    },
+    "STR-02": {
+      "current": 2,
+      "target": 3
+    },
+    "STR-03": {
+      "current": 2,
+      "target": 3
+    },
+    "STR-04": {
+      "current": 1,
+      "target": 2
+    },
+    "ORG-01": {
+      "current": 2,
+      "target": 3
+    },
+    "ORG-02": {
+      "current": 2,
+      "target": 3
+    },
+    "ORG-03": {
+      "current": 1,
+      "target": 3
+    },
+    "ORG-04": {
+      "current": 2,
+      "target": 3
+    },
+    "ORG-05": {
+      "current": 1,
+      "target": 3
+    },
+    "GOV-01": {
+      "current": 3,
+      "target": 4
+    },
+    "GOV-02": {
+      "current": 4,
+      "target": 5
+    },
+    "GOV-03": {
+      "current": 3,
+      "target": 4
+    },
+    "GOV-04": {
+      "current": 2,
+      "target": 4
+    },
+    "GOV-05": {
+      "current": 1,
+      "target": 3
+    },
+    "FIN-01": {
+      "current": 2,
+      "target": 3
+    },
+    "FIN-02": {
+      "current": 1,
+      "target": 3
+    },
+    "PLT-01": {
+      "current": 2,
+      "target": 4
+    },
+    "PLT-02": {
+      "current": 2,
+      "target": 4
+    },
+    "PLT-03": {
+      "current": 2,
+      "target": 4
+    },
+    "PLT-04": {
+      "current": 2,
+      "target": 4
+    },
+    "PLT-05": {
+      "current": 2,
+      "target": 4
+    },
+    "PLT-06": {
+      "current": 2,
+      "target": 4
+    },
+    "SEC-01": {
+      "current": 3,
+      "target": 5
+    },
+    "SEC-02": {
+      "current": 3,
+      "target": 5
+    },
+    "SEC-03": {
+      "current": 3,
+      "target": 5
+    },
+    "SEC-04": {
+      "current": 3,
+      "target": 5
+    },
+    "SEC-05": {
+      "current": 3,
+      "target": 5
+    },
+    "SEC-06": {
+      "current": 3,
+      "target": 5
+    },
+    "OPS-01": {
+      "current": 2,
+      "target": 4
+    },
+    "OPS-02": {
+      "current": 2,
+      "target": 4
+    },
+    "OPS-03": {
+      "current": 2,
+      "target": 4
+    },
+    "OPS-04": {
+      "current": 2,
+      "target": 4
+    },
+    "OPS-05": {
+      "current": 2,
+      "target": 4
+    }
+  }
+}

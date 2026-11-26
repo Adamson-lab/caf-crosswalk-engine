@@ -1,0 +1,42 @@
+{
+  "sample-bank": {
+    "org": "Sample Bank (synthetic)",
+    "readiness": {
+      "current": 2.58,
+      "target": 4.51
+    },
+    "evidence_ratio": 0.273,
+    "waves": 7,
+    "quarters": 12
+  },
+  "sample-enterprise": {
+    "org": "Sample Global Enterprise (synthetic)",
+    "readiness": {
+      "current": 3.03,
+      "target": 4.39
+    },
+    "evidence_ratio": 0.273,
+    "waves": 7,
+    "quarters": 10
+  },
+  "sample-federal": {
+    "org": "Sample Federal Agency (synthetic)",
+    "readiness": {
+      "current": 2.09,
+      "target": 3.96
+    },
+    "evidence_ratio": 0.273,
+    "waves": 7,
+    "quarters": 14
+  },
+  "sample-parastatal": {
+    "org": "Sample State Parastatal (synthetic)",
+    "readiness": {
+      "current": 1.28,
+      "target": 3.37
+    },
+    "evidence_ratio": 0.273,
+    "waves": 7,
+    "quarters": 15
+  }
+}

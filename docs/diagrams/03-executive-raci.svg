@@ -1,0 +1,457 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1018 925" width="1018" height="925" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<defs></defs>
+<rect width="1018" height="925" fill="#F8FAFC"/>
+<text x="28.0" y="38.0" font-size="22" fill="#0F172A" text-anchor="start" font-weight="700" >Executive accountability map (default RACI)</text>
+<text x="28.0" y="60.0" font-size="12.5" fill="#64748B" text-anchor="start" font-weight="400" >One Accountable executive per capability. Override per organisation; the validator rejects 0 or 2+ Accountables.</text>
+<text x="431.0" y="100.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >CEO</text>
+<text x="493.0" y="100.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >CIO</text>
+<text x="555.0" y="100.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >CTO</text>
+<text x="617.0" y="100.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >CISO</text>
+<text x="679.0" y="100.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >CFO</text>
+<text x="741.0" y="100.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >CRO</text>
+<text x="803.0" y="100.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >CHRO</text>
+<text x="865.0" y="100.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >CDO</text>
+<text x="927.0" y="100.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >COO</text>
+<rect x="28.0" y="114.0" width="5.0" height="17.0" rx="0" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="127.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >STR-01</text>
+<text x="100.0" y="127.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Business case and outcomes</text>
+<rect x="403.0" y="114.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="127.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="465.0" y="114.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="127.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="527.0" y="114.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="127.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="651.0" y="114.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="127.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="713.0" y="114.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="127.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="28.0" y="135.0" width="5.0" height="17.0" rx="0" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="148.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >STR-02</text>
+<text x="100.0" y="148.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Portfolio rationalization and migration strategy</text>
+<rect x="403.0" y="135.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="148.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="135.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="148.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="527.0" y="135.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="148.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="651.0" y="135.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="148.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="899.0" y="135.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="148.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="28.0" y="156.0" width="5.0" height="17.0" rx="0" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="169.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >STR-03</text>
+<text x="100.0" y="169.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Innovation and product management</text>
+<rect x="403.0" y="156.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="169.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="465.0" y="156.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="169.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="527.0" y="156.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="169.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="651.0" y="156.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="169.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="28.0" y="177.0" width="5.0" height="17.0" rx="0" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="190.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >STR-04</text>
+<text x="100.0" y="190.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Data and AI value realization</text>
+<rect x="403.0" y="177.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="190.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="527.0" y="177.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="190.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="651.0" y="177.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="190.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="713.0" y="177.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="190.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="837.0" y="177.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="865.0" y="190.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<line x1="28.0" y1="195.0" x2="990.0" y2="195.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="198.0" width="5.0" height="17.0" rx="0" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="211.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-01</text>
+<text x="100.0" y="211.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Executive sponsorship and transformational lead…</text>
+<rect x="403.0" y="198.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="211.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="465.0" y="198.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="211.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="651.0" y="198.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="211.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="775.0" y="198.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="803.0" y="211.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="28.0" y="219.0" width="5.0" height="17.0" rx="0" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="232.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-02</text>
+<text x="100.0" y="232.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Cloud operating model and organization design</text>
+<rect x="403.0" y="219.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="232.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="219.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="232.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="527.0" y="219.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="232.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="775.0" y="219.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="803.0" y="232.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="899.0" y="219.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="232.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="28.0" y="240.0" width="5.0" height="17.0" rx="0" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="253.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-03</text>
+<text x="100.0" y="253.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Skills and cloud fluency</text>
+<rect x="403.0" y="240.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="253.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="240.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="253.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="527.0" y="240.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="253.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="775.0" y="240.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="803.0" y="253.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="899.0" y="240.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="253.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="28.0" y="261.0" width="5.0" height="17.0" rx="0" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="274.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-04</text>
+<text x="100.0" y="274.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Change management and culture</text>
+<rect x="403.0" y="261.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="274.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="261.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="274.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="775.0" y="261.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="803.0" y="274.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="899.0" y="261.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="274.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="28.0" y="282.0" width="5.0" height="17.0" rx="0" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="295.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-05</text>
+<text x="100.0" y="295.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Partner and vendor strategy</text>
+<rect x="403.0" y="282.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="295.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="282.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="295.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="651.0" y="282.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="295.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="713.0" y="282.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="295.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="899.0" y="282.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="295.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<line x1="28.0" y1="300.0" x2="990.0" y2="300.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="303.0" width="5.0" height="17.0" rx="0" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="316.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-01</text>
+<text x="100.0" y="316.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Cloud governance and policy framework</text>
+<rect x="403.0" y="303.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="316.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="303.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="316.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="527.0" y="303.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="316.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="303.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="316.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="651.0" y="303.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="316.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="713.0" y="303.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="316.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="28.0" y="324.0" width="5.0" height="17.0" rx="0" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="337.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-02</text>
+<text x="100.0" y="337.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Risk and compliance management</text>
+<rect x="403.0" y="324.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="337.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="324.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="337.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="324.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="337.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="713.0" y="324.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="337.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="837.0" y="324.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="865.0" y="337.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="28.0" y="345.0" width="5.0" height="17.0" rx="0" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="358.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-03</text>
+<text x="100.0" y="358.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Program and benefits management</text>
+<rect x="403.0" y="345.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="358.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="345.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="358.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="651.0" y="345.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="358.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="899.0" y="345.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="358.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="28.0" y="366.0" width="5.0" height="17.0" rx="0" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="379.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-04</text>
+<text x="100.0" y="379.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Data governance and curation</text>
+<rect x="465.0" y="366.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="379.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="527.0" y="366.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="379.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="366.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="379.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="713.0" y="366.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="379.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="837.0" y="366.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="865.0" y="379.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="28.0" y="387.0" width="5.0" height="17.0" rx="0" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="400.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-05</text>
+<text x="100.0" y="400.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Third-party concentration risk and exit strategy</text>
+<rect x="403.0" y="387.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="400.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="387.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="400.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="387.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="400.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="651.0" y="387.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="400.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="713.0" y="387.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="400.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="899.0" y="387.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="400.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<line x1="28.0" y1="405.0" x2="990.0" y2="405.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="408.0" width="5.0" height="17.0" rx="0" fill="#CA8A04" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="421.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >FIN-01</text>
+<text x="100.0" y="421.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Cloud financial management (FinOps)</text>
+<rect x="403.0" y="408.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="421.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="408.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="421.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="527.0" y="408.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="421.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="651.0" y="408.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="421.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="899.0" y="408.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="421.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="28.0" y="429.0" width="5.0" height="17.0" rx="0" fill="#CA8A04" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="442.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >FIN-02</text>
+<text x="100.0" y="442.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Cost allocation, tagging and showback</text>
+<rect x="465.0" y="429.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="442.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="527.0" y="429.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="442.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="651.0" y="429.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="442.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="899.0" y="429.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="442.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<line x1="28.0" y1="447.0" x2="990.0" y2="447.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="450.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="463.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-01</text>
+<text x="100.0" y="463.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Landing zone and platform architecture</text>
+<rect x="465.0" y="450.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="463.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="527.0" y="450.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="463.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="589.0" y="450.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="463.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="651.0" y="450.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="463.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="713.0" y="450.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="463.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="28.0" y="471.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="484.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-02</text>
+<text x="100.0" y="484.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Network and connectivity foundation</text>
+<rect x="465.0" y="471.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="484.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="527.0" y="471.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="484.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="589.0" y="471.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="484.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="899.0" y="471.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="484.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="28.0" y="492.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="505.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-03</text>
+<text x="100.0" y="505.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Provisioning, IaC and account vending</text>
+<rect x="465.0" y="492.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="505.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="527.0" y="492.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="505.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="589.0" y="492.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="505.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="899.0" y="492.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="505.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="28.0" y="513.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="526.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-04</text>
+<text x="100.0" y="526.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Data platform and engineering</text>
+<rect x="465.0" y="513.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="526.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="527.0" y="513.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="526.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="513.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="526.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="837.0" y="513.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="865.0" y="526.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="28.0" y="534.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="547.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-05</text>
+<text x="100.0" y="547.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >CI/CD and modern application development</text>
+<rect x="465.0" y="534.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="547.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="527.0" y="534.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="547.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="589.0" y="534.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="547.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="899.0" y="534.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="547.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="28.0" y="555.0" width="5.0" height="17.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="568.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-06</text>
+<text x="100.0" y="568.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Migration and modernization factory</text>
+<rect x="403.0" y="555.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="568.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="555.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="568.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="527.0" y="555.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="568.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="651.0" y="555.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="568.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="899.0" y="555.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="568.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<line x1="28.0" y1="573.0" x2="990.0" y2="573.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="576.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="589.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-01</text>
+<text x="100.0" y="589.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Security governance and architecture</text>
+<rect x="403.0" y="576.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="589.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="576.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="589.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="527.0" y="576.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="589.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="576.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="589.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="713.0" y="576.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="589.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="28.0" y="597.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="610.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-02</text>
+<text x="100.0" y="610.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Identity and access management</text>
+<rect x="465.0" y="597.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="610.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="527.0" y="597.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="610.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="597.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="610.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="713.0" y="597.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="610.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="775.0" y="597.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="803.0" y="610.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="28.0" y="618.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="631.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-03</text>
+<text x="100.0" y="631.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Data protection and key management</text>
+<rect x="465.0" y="618.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="631.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="527.0" y="618.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="631.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="618.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="631.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="713.0" y="618.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="631.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="837.0" y="618.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="865.0" y="631.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="28.0" y="639.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="652.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-04</text>
+<text x="100.0" y="652.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Threat detection and incident response</text>
+<rect x="403.0" y="639.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="652.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="639.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="652.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="589.0" y="639.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="652.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="713.0" y="639.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="652.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="899.0" y="639.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="652.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="28.0" y="660.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="673.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-05</text>
+<text x="100.0" y="673.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Vulnerability and posture management</text>
+<rect x="465.0" y="660.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="673.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="527.0" y="660.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="673.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="660.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="673.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="713.0" y="660.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="673.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="28.0" y="681.0" width="5.0" height="17.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="694.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-06</text>
+<text x="100.0" y="694.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Application and supply-chain security</text>
+<rect x="465.0" y="681.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="694.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="527.0" y="681.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="694.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="681.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="694.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="713.0" y="681.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="694.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<line x1="28.0" y1="699.0" x2="990.0" y2="699.0" stroke="#CBD5E1" stroke-width="1" opacity="1"/>
+<rect x="28.0" y="702.0" width="5.0" height="17.0" rx="0" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="715.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-01</text>
+<text x="100.0" y="715.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Observability and event management</text>
+<rect x="465.0" y="702.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="715.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="527.0" y="702.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="715.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="702.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="715.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="899.0" y="702.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="715.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="28.0" y="723.0" width="5.0" height="17.0" rx="0" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="736.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-02</text>
+<text x="100.0" y="736.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Incident, problem and change management</text>
+<rect x="465.0" y="723.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="736.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="527.0" y="723.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="736.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="723.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="736.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="713.0" y="723.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="736.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="899.0" y="723.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="736.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="28.0" y="744.0" width="5.0" height="17.0" rx="0" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="757.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-03</text>
+<text x="100.0" y="757.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Resilience, disaster recovery and continuity</text>
+<rect x="403.0" y="744.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="757.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="465.0" y="744.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="757.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="527.0" y="744.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="757.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="713.0" y="744.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="757.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="899.0" y="744.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="757.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="28.0" y="765.0" width="5.0" height="17.0" rx="0" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="778.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-04</text>
+<text x="100.0" y="778.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Configuration, patch and drift management</text>
+<rect x="465.0" y="765.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="778.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="527.0" y="765.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="778.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="589.0" y="765.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="778.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="899.0" y="765.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="778.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="28.0" y="786.0" width="5.0" height="17.0" rx="0" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="42.0" y="799.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-05</text>
+<text x="100.0" y="799.0" font-size="11" fill="#0F172A" text-anchor="start" font-weight="400" >Performance, capacity and quota management</text>
+<rect x="465.0" y="786.0" width="56.0" height="17.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="799.0" font-size="11" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<rect x="527.0" y="786.0" width="56.0" height="17.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="799.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<rect x="651.0" y="786.0" width="56.0" height="17.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="799.0" font-size="11" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<rect x="899.0" y="786.0" width="56.0" height="17.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="799.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<text x="28.0" y="835.0" font-size="12.5" fill="#0F172A" text-anchor="start" font-weight="700" >Accountable load (capabilities)</text>
+<rect x="412.0" y="813.0" width="38.0" height="10.0" rx="2" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="431.0" y="849.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >2</text>
+<rect x="474.0" y="803.0" width="38.0" height="20.0" rx="2" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="493.0" y="849.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >4</text>
+<rect x="536.0" y="798.0" width="38.0" height="25.0" rx="2" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="555.0" y="849.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >5</text>
+<rect x="598.0" y="793.0" width="38.0" height="30.0" rx="2" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="617.0" y="849.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >6</text>
+<rect x="660.0" y="813.0" width="38.0" height="10.0" rx="2" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="679.0" y="849.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >2</text>
+<rect x="722.0" y="813.0" width="38.0" height="10.0" rx="2" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="741.0" y="849.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >2</text>
+<rect x="784.0" y="813.0" width="38.0" height="10.0" rx="2" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="803.0" y="849.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >2</text>
+<rect x="846.0" y="808.0" width="38.0" height="15.0" rx="2" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="865.0" y="849.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >3</text>
+<rect x="908.0" y="788.0" width="38.0" height="35.0" rx="2" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="927.0" y="849.0" font-size="12" fill="#0F172A" text-anchor="middle" font-weight="700" >7</text>
+<rect x="28.0" y="891.0" width="20.0" height="16.0" rx="3" fill="#0F172A" stroke="none" stroke-width="1" opacity="1" />
+<text x="38.0" y="903.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+<text x="54.0" y="904.0" font-size="11" fill="#64748B" text-anchor="start" font-weight="400" >Accountable</text>
+<rect x="148.0" y="891.0" width="20.0" height="16.0" rx="3" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="158.0" y="903.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="700" >R</text>
+<text x="174.0" y="904.0" font-size="11" fill="#64748B" text-anchor="start" font-weight="400" >Responsible</text>
+<rect x="268.0" y="891.0" width="20.0" height="16.0" rx="3" fill="#BFDBFE" stroke="none" stroke-width="1" opacity="1" />
+<text x="278.0" y="903.0" font-size="10.5" fill="#0F172A" text-anchor="middle" font-weight="700" >C</text>
+<text x="294.0" y="904.0" font-size="11" fill="#64748B" text-anchor="start" font-weight="400" >Consulted</text>
+<rect x="388.0" y="891.0" width="20.0" height="16.0" rx="3" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="1" />
+<text x="398.0" y="903.0" font-size="10.5" fill="#64748B" text-anchor="middle" font-weight="700" >I</text>
+<text x="414.0" y="904.0" font-size="11" fill="#64748B" text-anchor="start" font-weight="400" >Informed</text>
+</svg>

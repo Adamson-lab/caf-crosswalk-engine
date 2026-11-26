@@ -1,0 +1,1335 @@
+{
+  "org": "Sample Bank (synthetic)",
+  "slug": "sample-bank",
+  "sector": "bank",
+  "synthetic": true,
+  "capabilities": {
+    "STR-01": {
+      "current": 3,
+      "target": 4,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "STR-02": {
+      "current": 3,
+      "target": 4,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "STR-03": {
+      "current": 3,
+      "target": 4,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "STR-04": {
+      "current": 2,
+      "target": 4,
+      "self": 2,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "ORG-01": {
+      "current": 2,
+      "target": 4,
+      "self": 2,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "ORG-02": {
+      "current": 2,
+      "target": 4,
+      "self": 2,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "ORG-03": {
+      "current": 2,
+      "target": 4,
+      "self": 2,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "ORG-04": {
+      "current": 1,
+      "target": 4,
+      "self": 1,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "ORG-05": {
+      "current": 2,
+      "target": 4,
+      "self": 2,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "GOV-01": {
+      "current": 3,
+      "target": 5,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "GOV-02": {
+      "current": 3,
+      "target": 5,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "GOV-03": {
+      "current": 3,
+      "target": 5,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "GOV-04": {
+      "current": 3,
+      "target": 5,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "GOV-05": {
+      "current": 1,
+      "target": 4,
+      "self": 1,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "FIN-01": {
+      "current": 2,
+      "target": 4,
+      "self": 2,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "FIN-02": {
+      "current": 2,
+      "target": 4,
+      "self": 3,
+      "evidence": 2,
+      "source": "evidence",
+      "variance": 1
+    },
+    "PLT-01": {
+      "current": 2,
+      "target": 4,
+      "self": 3,
+      "evidence": 2,
+      "source": "evidence",
+      "variance": 1
+    },
+    "PLT-02": {
+      "current": 3,
+      "target": 4,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "PLT-03": {
+      "current": 2,
+      "target": 4,
+      "self": 3,
+      "evidence": 2,
+      "source": "evidence",
+      "variance": 1
+    },
+    "PLT-04": {
+      "current": 2,
+      "target": 4,
+      "self": 2,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "PLT-05": {
+      "current": 3,
+      "target": 4,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "PLT-06": {
+      "current": 3,
+      "target": 4,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "SEC-01": {
+      "current": 4,
+      "target": 5,
+      "self": 4,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "SEC-02": {
+      "current": 3,
+      "target": 5,
+      "self": 4,
+      "evidence": 3,
+      "source": "evidence",
+      "variance": 1
+    },
+    "SEC-03": {
+      "current": 4,
+      "target": 5,
+      "self": 4,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "SEC-04": {
+      "current": 3,
+      "target": 5,
+      "self": 4,
+      "evidence": 3,
+      "source": "evidence",
+      "variance": 1
+    },
+    "SEC-05": {
+      "current": 2,
+      "target": 5,
+      "self": 4,
+      "evidence": 2,
+      "source": "evidence",
+      "variance": 2
+    },
+    "SEC-06": {
+      "current": 3,
+      "target": 5,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "OPS-01": {
+      "current": 3,
+      "target": 5,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "OPS-02": {
+      "current": 3,
+      "target": 5,
+      "self": 3,
+      "evidence": null,
+      "source": "self-assessed",
+      "variance": null
+    },
+    "OPS-03": {
+      "current": 2,
+      "target": 5,
+      "self": 3,
+      "evidence": 2,
+      "source": "evidence",
+      "variance": 1
+    },
+    "OPS-04": {
+      "current": 3,
+      "target": 5,
+      "self": 3,
+      "evidence": 3,
+      "source": "evidence",
+      "variance": 0
+    },
+    "OPS-05": {
+      "current": 3,
+      "target": 5,
+      "self": 3,
+      "evidence": 3,
+      "source": "evidence",
+      "variance": 0
+    }
+  },
+  "weights": {
+    "STR-01": 1.0,
+    "STR-02": 1.0,
+    "STR-03": 1.0,
+    "STR-04": 1.0,
+    "ORG-01": 1.0,
+    "ORG-02": 1.0,
+    "ORG-03": 1.0,
+    "ORG-04": 1.0,
+    "ORG-05": 1.0,
+    "GOV-01": 1.0,
+    "GOV-02": 2.0,
+    "GOV-03": 1.0,
+    "GOV-04": 1.0,
+    "GOV-05": 2.0,
+    "FIN-01": 1.2,
+    "FIN-02": 1.0,
+    "PLT-01": 1.4,
+    "PLT-02": 1.0,
+    "PLT-03": 1.0,
+    "PLT-04": 1.0,
+    "PLT-05": 1.0,
+    "PLT-06": 1.0,
+    "SEC-01": 1.6,
+    "SEC-02": 1.6,
+    "SEC-03": 1.6,
+    "SEC-04": 1.8,
+    "SEC-05": 1.4,
+    "SEC-06": 1.0,
+    "OPS-01": 1.0,
+    "OPS-02": 1.4,
+    "OPS-03": 2.0,
+    "OPS-04": 1.3,
+    "OPS-05": 1.0
+  },
+  "elements": {
+    "azure": {
+      "azure.strategy.motivations": {
+        "name": "Define motivations",
+        "group": "strategy",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-01"
+        ]
+      },
+      "azure.strategy.outcomes": {
+        "name": "Document business outcomes",
+        "group": "strategy",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-01"
+        ]
+      },
+      "azure.strategy.business-justification": {
+        "name": "Develop business justification",
+        "group": "strategy",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-01"
+        ]
+      },
+      "azure.plan.digital-estate": {
+        "name": "Understand the digital estate",
+        "group": "plan",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-02"
+        ]
+      },
+      "azure.plan.organizational-alignment": {
+        "name": "Align organization",
+        "group": "plan",
+        "current": 1.75,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-01",
+          "ORG-02",
+          "ORG-04"
+        ]
+      },
+      "azure.plan.skills-readiness": {
+        "name": "Skills readiness plan",
+        "group": "plan",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-03"
+        ]
+      },
+      "azure.plan.adoption-plan": {
+        "name": "Cloud adoption plan",
+        "group": "plan",
+        "current": 3.0,
+        "target": 4.33,
+        "direct": true,
+        "caps": [
+          "STR-02",
+          "GOV-03"
+        ]
+      },
+      "azure.ready.operating-model": {
+        "name": "Cloud operating model and team structure",
+        "group": "ready",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-02"
+        ]
+      },
+      "azure.ready.landing-zone": {
+        "name": "Landing zone",
+        "group": "ready",
+        "current": 2.33,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "PLT-01",
+          "PLT-02"
+        ]
+      },
+      "azure.adopt.migrate": {
+        "name": "Migrate",
+        "group": "adopt",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "PLT-06"
+        ]
+      },
+      "azure.adopt.innovate": {
+        "name": "Innovate and modernize",
+        "group": "adopt",
+        "current": 2.75,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-03",
+          "PLT-04",
+          "PLT-05"
+        ]
+      },
+      "azure.govern.benchmark-and-foundation": {
+        "name": "Governance benchmark and foundation",
+        "group": "govern",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "GOV-01",
+          "GOV-02"
+        ]
+      },
+      "azure.govern.cost-management": {
+        "name": "Cost management discipline",
+        "group": "govern",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "FIN-01",
+          "FIN-02"
+        ]
+      },
+      "azure.govern.security-baseline": {
+        "name": "Security baseline discipline",
+        "group": "govern",
+        "current": 2.33,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "GOV-02",
+          "SEC-05"
+        ]
+      },
+      "azure.govern.resource-consistency": {
+        "name": "Resource consistency discipline",
+        "group": "govern",
+        "current": 2.67,
+        "target": 4.67,
+        "direct": true,
+        "caps": [
+          "GOV-01",
+          "FIN-02"
+        ]
+      },
+      "azure.govern.identity-baseline": {
+        "name": "Identity baseline discipline",
+        "group": "govern",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-02"
+        ]
+      },
+      "azure.govern.deployment-acceleration": {
+        "name": "Deployment acceleration discipline",
+        "group": "govern",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "PLT-03"
+        ]
+      },
+      "azure.secure.zero-trust": {
+        "name": "Security strategy and Zero Trust",
+        "group": "secure",
+        "current": 3.67,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-01",
+          "SEC-06"
+        ]
+      },
+      "azure.secure.protect-data": {
+        "name": "Protect data and assets",
+        "group": "secure",
+        "current": 4.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-03"
+        ]
+      },
+      "azure.secure.detect-respond": {
+        "name": "Detect and respond",
+        "group": "secure",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-04"
+        ]
+      },
+      "azure.manage.operations-baseline": {
+        "name": "Operations baseline",
+        "group": "manage",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-01"
+        ]
+      },
+      "azure.manage.business-commitments": {
+        "name": "Business commitments (SLA, continuity)",
+        "group": "manage",
+        "current": 2.0,
+        "target": 4.67,
+        "direct": true,
+        "caps": [
+          "FIN-01",
+          "OPS-03"
+        ]
+      },
+      "azure.manage.platform-operations": {
+        "name": "Platform operations",
+        "group": "manage",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-02",
+          "OPS-04"
+        ]
+      },
+      "azure.manage.workload-operations": {
+        "name": "Workload operations",
+        "group": "manage",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-05"
+        ]
+      }
+    },
+    "aws": {
+      "aws.business.strategy-management": {
+        "name": "Strategy management",
+        "group": "business",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-01"
+        ]
+      },
+      "aws.business.portfolio-management": {
+        "name": "Portfolio management",
+        "group": "business",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-02"
+        ]
+      },
+      "aws.business.innovation-management": {
+        "name": "Innovation management",
+        "group": "business",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-03"
+        ]
+      },
+      "aws.business.product-management": {
+        "name": "Product management",
+        "group": "business",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-03"
+        ]
+      },
+      "aws.business.strategic-partnership": {
+        "name": "Strategic partnership",
+        "group": "business",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-05"
+        ]
+      },
+      "aws.business.data-monetization": {
+        "name": "Data monetization",
+        "group": "business",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-04"
+        ]
+      },
+      "aws.business.business-insights": {
+        "name": "Business insights",
+        "group": "business",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-04"
+        ]
+      },
+      "aws.business.data-science": {
+        "name": "Data science",
+        "group": "business",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-04"
+        ]
+      },
+      "aws.people.culture-evolution": {
+        "name": "Culture evolution",
+        "group": "people",
+        "current": 1.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-04"
+        ]
+      },
+      "aws.people.transformational-leadership": {
+        "name": "Transformational leadership",
+        "group": "people",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-01"
+        ]
+      },
+      "aws.people.cloud-fluency": {
+        "name": "Cloud fluency",
+        "group": "people",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-03"
+        ]
+      },
+      "aws.people.workforce-transformation": {
+        "name": "Workforce transformation",
+        "group": "people",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-03"
+        ]
+      },
+      "aws.people.change-acceleration": {
+        "name": "Change acceleration",
+        "group": "people",
+        "current": 1.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-04"
+        ]
+      },
+      "aws.people.organization-design": {
+        "name": "Organization design",
+        "group": "people",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-02"
+        ]
+      },
+      "aws.governance.program-and-project-management": {
+        "name": "Program and project management",
+        "group": "governance",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "GOV-03"
+        ]
+      },
+      "aws.governance.benefits-management": {
+        "name": "Benefits management",
+        "group": "governance",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "GOV-03"
+        ]
+      },
+      "aws.governance.risk-management": {
+        "name": "Risk management",
+        "group": "governance",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "GOV-02"
+        ]
+      },
+      "aws.governance.cloud-financial-management": {
+        "name": "Cloud financial management",
+        "group": "governance",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "FIN-01",
+          "FIN-02"
+        ]
+      },
+      "aws.governance.application-portfolio-management": {
+        "name": "Application portfolio management",
+        "group": "governance",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-02"
+        ]
+      },
+      "aws.governance.data-governance": {
+        "name": "Data governance",
+        "group": "governance",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "GOV-04"
+        ]
+      },
+      "aws.governance.data-curation": {
+        "name": "Data curation",
+        "group": "governance",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "GOV-04"
+        ]
+      },
+      "aws.platform.platform-architecture": {
+        "name": "Platform architecture",
+        "group": "platform",
+        "current": 2.5,
+        "target": 4.25,
+        "direct": true,
+        "caps": [
+          "GOV-01",
+          "PLT-01",
+          "PLT-02"
+        ]
+      },
+      "aws.platform.data-architecture": {
+        "name": "Data architecture",
+        "group": "platform",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "PLT-04"
+        ]
+      },
+      "aws.platform.platform-engineering": {
+        "name": "Platform engineering",
+        "group": "platform",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "PLT-03"
+        ]
+      },
+      "aws.platform.data-engineering": {
+        "name": "Data engineering",
+        "group": "platform",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "PLT-04"
+        ]
+      },
+      "aws.platform.provisioning-and-orchestration": {
+        "name": "Provisioning and orchestration",
+        "group": "platform",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "PLT-03"
+        ]
+      },
+      "aws.platform.modern-application-development": {
+        "name": "Modern application development",
+        "group": "platform",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "PLT-05",
+          "PLT-06"
+        ]
+      },
+      "aws.platform.continuous-integration-and-continuous-delivery": {
+        "name": "Continuous integration and continuous delivery",
+        "group": "platform",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "PLT-05"
+        ]
+      },
+      "aws.security.security-governance": {
+        "name": "Security governance",
+        "group": "security",
+        "current": 4.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-01"
+        ]
+      },
+      "aws.security.security-assurance": {
+        "name": "Security assurance",
+        "group": "security",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "GOV-02"
+        ]
+      },
+      "aws.security.identity-and-access-management": {
+        "name": "Identity and access management",
+        "group": "security",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-02"
+        ]
+      },
+      "aws.security.threat-detection": {
+        "name": "Threat detection",
+        "group": "security",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-04"
+        ]
+      },
+      "aws.security.vulnerability-management": {
+        "name": "Vulnerability management",
+        "group": "security",
+        "current": 2.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-05"
+        ]
+      },
+      "aws.security.infrastructure-protection": {
+        "name": "Infrastructure protection",
+        "group": "security",
+        "current": 2.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-05"
+        ]
+      },
+      "aws.security.data-protection": {
+        "name": "Data protection",
+        "group": "security",
+        "current": 4.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-03"
+        ]
+      },
+      "aws.security.application-security": {
+        "name": "Application security",
+        "group": "security",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-06"
+        ]
+      },
+      "aws.security.incident-response": {
+        "name": "Incident response",
+        "group": "security",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-04"
+        ]
+      },
+      "aws.operations.observability": {
+        "name": "Observability",
+        "group": "operations",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-01"
+        ]
+      },
+      "aws.operations.event-management": {
+        "name": "Event management",
+        "group": "operations",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-01"
+        ]
+      },
+      "aws.operations.incident-and-problem-management": {
+        "name": "Incident and problem management",
+        "group": "operations",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-02"
+        ]
+      },
+      "aws.operations.change-and-release-management": {
+        "name": "Change and release management",
+        "group": "operations",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-02"
+        ]
+      },
+      "aws.operations.performance-and-capacity-management": {
+        "name": "Performance and capacity management",
+        "group": "operations",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-05"
+        ]
+      },
+      "aws.operations.configuration-management": {
+        "name": "Configuration management",
+        "group": "operations",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-04"
+        ]
+      },
+      "aws.operations.patch-management": {
+        "name": "Patch management",
+        "group": "operations",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-04"
+        ]
+      },
+      "aws.operations.availability-and-continuity-management": {
+        "name": "Availability and continuity management",
+        "group": "operations",
+        "current": 2.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-03"
+        ]
+      },
+      "aws.operations.application-management": {
+        "name": "Application management",
+        "group": "operations",
+        "current": 3.0,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-05"
+        ]
+      }
+    },
+    "gcp": {
+      "gcp.learn.skills-programs": {
+        "name": "Skills and training programs",
+        "group": "learn",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-03"
+        ]
+      },
+      "gcp.learn.partner-ecosystem": {
+        "name": "Partner ecosystem",
+        "group": "learn",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-05"
+        ]
+      },
+      "gcp.learn.hands-on-experimentation": {
+        "name": "Hands-on experimentation",
+        "group": "learn",
+        "current": 3.0,
+        "target": 4.0,
+        "direct": false,
+        "caps": [
+          "STR-03"
+        ]
+      },
+      "gcp.lead.executive-sponsorship": {
+        "name": "Executive sponsorship and mandate",
+        "group": "lead",
+        "current": 2.33,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "STR-01",
+          "ORG-01"
+        ]
+      },
+      "gcp.lead.cross-functional-teams": {
+        "name": "Cross-functional teams",
+        "group": "lead",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "ORG-02"
+        ]
+      },
+      "gcp.lead.team-autonomy": {
+        "name": "Team autonomy and self-service",
+        "group": "lead",
+        "current": 1.5,
+        "target": 4.0,
+        "direct": false,
+        "caps": [
+          "ORG-02",
+          "ORG-04"
+        ]
+      },
+      "gcp.scale.automation-iac": {
+        "name": "Automation and infrastructure as code",
+        "group": "scale",
+        "current": 2.25,
+        "target": 4.25,
+        "direct": true,
+        "caps": [
+          "PLT-01",
+          "PLT-03",
+          "OPS-04"
+        ]
+      },
+      "gcp.scale.managed-services": {
+        "name": "Managed, cloud-native services",
+        "group": "scale",
+        "current": 3.0,
+        "target": 4.33,
+        "direct": false,
+        "caps": [
+          "PLT-05",
+          "PLT-06",
+          "OPS-05"
+        ]
+      },
+      "gcp.scale.reliability-sre": {
+        "name": "Reliability engineering",
+        "group": "scale",
+        "current": 2.5,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "OPS-01",
+          "OPS-02",
+          "OPS-03"
+        ]
+      },
+      "gcp.scale.cost-optimization": {
+        "name": "Cost optimization",
+        "group": "scale",
+        "current": 2.0,
+        "target": 4.0,
+        "direct": true,
+        "caps": [
+          "FIN-01",
+          "FIN-02"
+        ]
+      },
+      "gcp.secure.identity-least-privilege": {
+        "name": "Identity and least privilege",
+        "group": "secure",
+        "current": 3.33,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "SEC-01",
+          "SEC-02"
+        ]
+      },
+      "gcp.secure.data-protection": {
+        "name": "Data protection",
+        "group": "secure",
+        "current": 3.67,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "GOV-04",
+          "SEC-03"
+        ]
+      },
+      "gcp.secure.posture-detection-response": {
+        "name": "Posture, detection and response",
+        "group": "secure",
+        "current": 2.75,
+        "target": 5.0,
+        "direct": true,
+        "caps": [
+          "GOV-02",
+          "SEC-04",
+          "SEC-05"
+        ]
+      }
+    }
+  },
+  "groups": {
+    "azure": {
+      "strategy": {
+        "label": "Strategy",
+        "current": 3.0,
+        "target": 4.0,
+        "n": 3
+      },
+      "plan": {
+        "label": "Plan",
+        "current": 2.44,
+        "target": 4.08,
+        "n": 4
+      },
+      "ready": {
+        "label": "Ready",
+        "current": 2.17,
+        "target": 4.0,
+        "n": 2
+      },
+      "adopt": {
+        "label": "Adopt",
+        "current": 2.88,
+        "target": 4.0,
+        "n": 2
+      },
+      "govern": {
+        "label": "Govern",
+        "current": 2.5,
+        "target": 4.61,
+        "n": 6
+      },
+      "secure": {
+        "label": "Secure",
+        "current": 3.56,
+        "target": 5.0,
+        "n": 3
+      },
+      "manage": {
+        "label": "Manage",
+        "current": 2.75,
+        "target": 4.92,
+        "n": 4
+      }
+    },
+    "aws": {
+      "business": {
+        "label": "Business",
+        "current": 2.5,
+        "target": 4.0,
+        "n": 8
+      },
+      "people": {
+        "label": "People",
+        "current": 1.67,
+        "target": 4.0,
+        "n": 6
+      },
+      "governance": {
+        "label": "Governance",
+        "current": 2.86,
+        "target": 4.71,
+        "n": 7
+      },
+      "platform": {
+        "label": "Platform",
+        "current": 2.36,
+        "target": 4.04,
+        "n": 7
+      },
+      "security": {
+        "label": "Security",
+        "current": 3.0,
+        "target": 5.0,
+        "n": 9
+      },
+      "operations": {
+        "label": "Operations",
+        "current": 2.89,
+        "target": 5.0,
+        "n": 9
+      }
+    },
+    "gcp": {
+      "learn": {
+        "label": "Learn",
+        "current": 2.33,
+        "target": 4.0,
+        "n": 3
+      },
+      "lead": {
+        "label": "Lead",
+        "current": 1.94,
+        "target": 4.0,
+        "n": 3
+      },
+      "scale": {
+        "label": "Scale",
+        "current": 2.44,
+        "target": 4.39,
+        "n": 4
+      },
+      "secure": {
+        "label": "Secure",
+        "current": 3.25,
+        "target": 5.0,
+        "n": 3
+      }
+    }
+  },
+  "domains": {
+    "STR": {
+      "label": "Strategy & Value",
+      "current": 2.75,
+      "target": 4,
+      "n": 4
+    },
+    "ORG": {
+      "label": "Organization & People",
+      "current": 1.8,
+      "target": 4,
+      "n": 5
+    },
+    "GOV": {
+      "label": "Governance & Risk",
+      "current": 2.6,
+      "target": 4.8,
+      "n": 5
+    },
+    "FIN": {
+      "label": "Financial Management",
+      "current": 2,
+      "target": 4,
+      "n": 2
+    },
+    "PLT": {
+      "label": "Platform & Engineering",
+      "current": 2.5,
+      "target": 4,
+      "n": 6
+    },
+    "SEC": {
+      "label": "Security",
+      "current": 3.17,
+      "target": 5,
+      "n": 6
+    },
+    "OPS": {
+      "label": "Operations & Resilience",
+      "current": 2.8,
+      "target": 5,
+      "n": 5
+    }
+  },
+  "readiness_index": {
+    "current": 2.58,
+    "target": 4.51
+  },
+  "evidence_ratio": 0.273,
+  "evidence_n": 9
+}

@@ -1,0 +1,10 @@
+[project]
+name = "caf-crosswalk-engine"
+version = "1.0.0"
+description = "Azure CAF / AWS CAF / Google CAF crosswalk, scoring and roadmap engine"
+requires-python = ">=3.11"
+dependencies = []
+[project.scripts]
+caf-crosswalk = "caf_crosswalk.cli:main"
+[tool.setuptools]
+packages = ["caf_crosswalk"]

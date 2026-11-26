@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1874 444" width="1874" height="444" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<defs><marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94A3B8"/></marker></defs>
+<rect width="1874" height="444" fill="#F8FAFC"/>
+<text x="28.0" y="38.0" font-size="22" fill="#0F172A" text-anchor="start" font-weight="700" >Sample Global Enterprise (synthetic): dependency waves</text>
+<text x="28.0" y="60.0" font-size="12.5" fill="#64748B" text-anchor="start" font-weight="400" >Columns are delivery waves (a capability cannot mature before its prerequisites). Red outline = a prerequisite is below level 2: maturity gate.</text>
+<text x="28.0" y="96.0" font-size="12.5" fill="#0F172A" text-anchor="start" font-weight="700" >Wave 1</text>
+<line x1="28.0" y1="104.0" x2="234.0" y2="104.0" stroke="#CBD5E1" stroke-width="1.5" opacity="1"/>
+<text x="290.0" y="96.0" font-size="12.5" fill="#0F172A" text-anchor="start" font-weight="700" >Wave 2</text>
+<line x1="290.0" y1="104.0" x2="496.0" y2="104.0" stroke="#CBD5E1" stroke-width="1.5" opacity="1"/>
+<text x="552.0" y="96.0" font-size="12.5" fill="#0F172A" text-anchor="start" font-weight="700" >Wave 3</text>
+<line x1="552.0" y1="104.0" x2="758.0" y2="104.0" stroke="#CBD5E1" stroke-width="1.5" opacity="1"/>
+<text x="814.0" y="96.0" font-size="12.5" fill="#0F172A" text-anchor="start" font-weight="700" >Wave 4</text>
+<line x1="814.0" y1="104.0" x2="1020.0" y2="104.0" stroke="#CBD5E1" stroke-width="1.5" opacity="1"/>
+<text x="1076.0" y="96.0" font-size="12.5" fill="#0F172A" text-anchor="start" font-weight="700" >Wave 5</text>
+<line x1="1076.0" y1="104.0" x2="1282.0" y2="104.0" stroke="#CBD5E1" stroke-width="1.5" opacity="1"/>
+<text x="1338.0" y="96.0" font-size="12.5" fill="#0F172A" text-anchor="start" font-weight="700" >Wave 6</text>
+<line x1="1338.0" y1="104.0" x2="1544.0" y2="104.0" stroke="#CBD5E1" stroke-width="1.5" opacity="1"/>
+<text x="1600.0" y="96.0" font-size="12.5" fill="#0F172A" text-anchor="start" font-weight="700" >Wave 7</text>
+<line x1="1600.0" y1="104.0" x2="1806.0" y2="104.0" stroke="#CBD5E1" stroke-width="1.5" opacity="1"/>
+<path d="M234,162.0 C262.0,162.0 262.0,327.0 290,327.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M234,162.0 C262.0,162.0 262.0,360.0 290,360.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M234,162.0 C786.0,162.0 786.0,261.0 1338,261.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1282,294.0 C1310.0,294.0 1310.0,261.0 1338,261.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M234,129.0 C262.0,129.0 262.0,195.0 290,195.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M234,129.0 C262.0,129.0 262.0,228.0 290,228.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M234,129.0 C262.0,129.0 262.0,261.0 290,261.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M234,162.0 C262.0,162.0 262.0,294.0 290,294.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M234,129.0 C262.0,129.0 262.0,129.0 290,129.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M496,129.0 C524.0,129.0 524.0,162.0 552,162.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M234,162.0 C262.0,162.0 262.0,162.0 290,162.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M496,129.0 C524.0,129.0 524.0,195.0 552,195.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M758,162.0 C786.0,162.0 786.0,129.0 814,129.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M496,294.0 C655.0,294.0 655.0,129.0 814,129.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M496,129.0 C524.0,129.0 524.0,129.0 552,129.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1020,162.0 C1048.0,162.0 1048.0,129.0 1076,129.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M496,129.0 C655.0,129.0 655.0,162.0 814,162.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M758,228.0 C786.0,228.0 786.0,162.0 814,162.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1020,162.0 C1048.0,162.0 1048.0,228.0 1076,228.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1020,162.0 C1048.0,162.0 1048.0,261.0 1076,261.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1020,162.0 C1048.0,162.0 1048.0,294.0 1076,294.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M758,195.0 C917.0,195.0 917.0,294.0 1076,294.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1282,261.0 C1310.0,261.0 1310.0,228.0 1338,228.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1020,162.0 C1048.0,162.0 1048.0,327.0 1076,327.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M496,327.0 C786.0,327.0 786.0,327.0 1076,327.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M496,129.0 C524.0,129.0 524.0,228.0 552,228.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M758,228.0 C786.0,228.0 786.0,195.0 814,195.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M758,228.0 C786.0,228.0 786.0,228.0 814,228.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1020,195.0 C1048.0,195.0 1048.0,360.0 1076,360.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M758,228.0 C786.0,228.0 786.0,261.0 814,261.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1544,228.0 C1572.0,228.0 1572.0,129.0 1600,129.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1020,162.0 C1048.0,162.0 1048.0,162.0 1076,162.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1282,162.0 C1310.0,162.0 1310.0,129.0 1338,129.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1020,162.0 C1048.0,162.0 1048.0,195.0 1076,195.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1282,261.0 C1310.0,261.0 1310.0,162.0 1338,162.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<path d="M1282,162.0 C1310.0,162.0 1310.0,195.0 1338,195.0" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.55" marker-end="url(#ad)"/>
+<rect x="28.0" y="116.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="28.0" y="116.0" width="4.0" height="26.0" rx="2" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="38.0" y="133.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-01</text>
+<text x="84.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Executive sponsorshi…</text>
+<text x="228.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="28.0" y="149.0" width="206.0" height="26.0" rx="5" fill="hsl(105,62%,54%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="28.0" y="149.0" width="4.0" height="26.0" rx="2" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="38.0" y="166.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >STR-01</text>
+<text x="84.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Business case and ou…</text>
+<text x="228.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="290.0" y="116.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="290.0" y="116.0" width="4.0" height="26.0" rx="2" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="300.0" y="133.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-01</text>
+<text x="346.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Cloud governance and…</text>
+<text x="490.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="290.0" y="149.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="290.0" y="149.0" width="4.0" height="26.0" rx="2" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="300.0" y="166.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-03</text>
+<text x="346.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Program and benefits…</text>
+<text x="490.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="290.0" y="182.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="290.0" y="182.0" width="4.0" height="26.0" rx="2" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="300.0" y="199.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-02</text>
+<text x="346.0" y="199.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Cloud operating mode…</text>
+<text x="490.0" y="199.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="290.0" y="215.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="290.0" y="215.0" width="4.0" height="26.0" rx="2" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="300.0" y="232.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-03</text>
+<text x="346.0" y="232.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Skills and cloud flu…</text>
+<text x="490.0" y="232.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="290.0" y="248.0" width="206.0" height="26.0" rx="5" fill="hsl(55,62%,56%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="290.0" y="248.0" width="4.0" height="26.0" rx="2" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="300.0" y="265.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-04</text>
+<text x="346.0" y="265.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Change management an…</text>
+<text x="490.0" y="265.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+2</text>
+<rect x="290.0" y="281.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="290.0" y="281.0" width="4.0" height="26.0" rx="2" fill="#DB2777" stroke="none" stroke-width="1" opacity="1" />
+<text x="300.0" y="298.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >ORG-05</text>
+<text x="346.0" y="298.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Partner and vendor s…</text>
+<text x="490.0" y="298.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="290.0" y="314.0" width="206.0" height="26.0" rx="5" fill="hsl(105,62%,54%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="290.0" y="314.0" width="4.0" height="26.0" rx="2" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="300.0" y="331.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >STR-02</text>
+<text x="346.0" y="331.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Portfolio rationaliz…</text>
+<text x="490.0" y="331.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="290.0" y="347.0" width="206.0" height="26.0" rx="5" fill="hsl(105,62%,54%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="290.0" y="347.0" width="4.0" height="26.0" rx="2" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="300.0" y="364.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >STR-03</text>
+<text x="346.0" y="364.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Innovation and produ…</text>
+<text x="490.0" y="364.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="552.0" y="116.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="552.0" y="116.0" width="4.0" height="26.0" rx="2" fill="#CA8A04" stroke="none" stroke-width="1" opacity="1" />
+<text x="562.0" y="133.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >FIN-01</text>
+<text x="608.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Cloud financial mana…</text>
+<text x="752.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+2</text>
+<rect x="552.0" y="149.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="552.0" y="149.0" width="4.0" height="26.0" rx="2" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="562.0" y="166.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-02</text>
+<text x="608.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Risk and compliance …</text>
+<text x="752.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="552.0" y="182.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="552.0" y="182.0" width="4.0" height="26.0" rx="2" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="562.0" y="199.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-04</text>
+<text x="608.0" y="199.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Data governance and …</text>
+<text x="752.0" y="199.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="552.0" y="215.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="552.0" y="215.0" width="4.0" height="26.0" rx="2" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="562.0" y="232.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-01</text>
+<text x="608.0" y="232.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Security governance …</text>
+<text x="752.0" y="232.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="814.0" y="116.0" width="206.0" height="26.0" rx="5" fill="hsl(55,62%,56%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="814.0" y="116.0" width="4.0" height="26.0" rx="2" fill="#0F766E" stroke="none" stroke-width="1" opacity="1" />
+<text x="824.0" y="133.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >GOV-05</text>
+<text x="870.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Third-party concentr…</text>
+<text x="1014.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+2</text>
+<rect x="814.0" y="149.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="814.0" y="149.0" width="4.0" height="26.0" rx="2" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="824.0" y="166.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-01</text>
+<text x="870.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Landing zone and pla…</text>
+<text x="1014.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+2</text>
+<rect x="814.0" y="182.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="814.0" y="182.0" width="4.0" height="26.0" rx="2" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="824.0" y="199.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-02</text>
+<text x="870.0" y="199.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Identity and access …</text>
+<text x="1014.0" y="199.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="814.0" y="215.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="814.0" y="215.0" width="4.0" height="26.0" rx="2" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="824.0" y="232.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-03</text>
+<text x="870.0" y="232.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Data protection and …</text>
+<text x="1014.0" y="232.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="814.0" y="248.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="814.0" y="248.0" width="4.0" height="26.0" rx="2" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="824.0" y="265.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-05</text>
+<text x="870.0" y="265.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Vulnerability and po…</text>
+<text x="1014.0" y="265.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="1076.0" y="116.0" width="206.0" height="26.0" rx="5" fill="hsl(55,62%,56%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1076.0" y="116.0" width="4.0" height="26.0" rx="2" fill="#CA8A04" stroke="none" stroke-width="1" opacity="1" />
+<text x="1086.0" y="133.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >FIN-02</text>
+<text x="1132.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Cost allocation, tag…</text>
+<text x="1276.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+3</text>
+<rect x="1076.0" y="149.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1076.0" y="149.0" width="4.0" height="26.0" rx="2" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="1086.0" y="166.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-01</text>
+<text x="1132.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Observability and ev…</text>
+<text x="1276.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="1076.0" y="182.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1076.0" y="182.0" width="4.0" height="26.0" rx="2" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="1086.0" y="199.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-03</text>
+<text x="1132.0" y="199.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Resilience, disaster…</text>
+<text x="1276.0" y="199.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="1076.0" y="215.0" width="206.0" height="26.0" rx="5" fill="hsl(105,62%,54%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1076.0" y="215.0" width="4.0" height="26.0" rx="2" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="1086.0" y="232.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-02</text>
+<text x="1132.0" y="232.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Network and connecti…</text>
+<text x="1276.0" y="232.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="1076.0" y="248.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1076.0" y="248.0" width="4.0" height="26.0" rx="2" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="1086.0" y="265.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-03</text>
+<text x="1132.0" y="265.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Provisioning, IaC an…</text>
+<text x="1276.0" y="265.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+2</text>
+<rect x="1076.0" y="281.0" width="206.0" height="26.0" rx="5" fill="hsl(105,62%,54%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1076.0" y="281.0" width="4.0" height="26.0" rx="2" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="1086.0" y="298.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-04</text>
+<text x="1132.0" y="298.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Data platform and en…</text>
+<text x="1276.0" y="298.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="1076.0" y="314.0" width="206.0" height="26.0" rx="5" fill="hsl(105,62%,54%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1076.0" y="314.0" width="4.0" height="26.0" rx="2" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="1086.0" y="331.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-06</text>
+<text x="1132.0" y="331.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Migration and modern…</text>
+<text x="1276.0" y="331.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="1076.0" y="347.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1076.0" y="347.0" width="4.0" height="26.0" rx="2" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="1086.0" y="364.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-04</text>
+<text x="1132.0" y="364.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Threat detection and…</text>
+<text x="1276.0" y="364.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="1338.0" y="116.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1338.0" y="116.0" width="4.0" height="26.0" rx="2" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="1348.0" y="133.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-02</text>
+<text x="1394.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Incident, problem an…</text>
+<text x="1538.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="1338.0" y="149.0" width="206.0" height="26.0" rx="5" fill="hsl(55,62%,56%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1338.0" y="149.0" width="4.0" height="26.0" rx="2" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="1348.0" y="166.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-04</text>
+<text x="1394.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Configuration, patch…</text>
+<text x="1538.0" y="166.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+2</text>
+<rect x="1338.0" y="182.0" width="206.0" height="26.0" rx="5" fill="hsl(55,62%,56%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1338.0" y="182.0" width="4.0" height="26.0" rx="2" fill="#EA580C" stroke="none" stroke-width="1" opacity="1" />
+<text x="1348.0" y="199.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >OPS-05</text>
+<text x="1394.0" y="199.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Performance, capacit…</text>
+<text x="1538.0" y="199.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+2</text>
+<rect x="1338.0" y="215.0" width="206.0" height="26.0" rx="5" fill="hsl(105,62%,54%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1338.0" y="215.0" width="4.0" height="26.0" rx="2" fill="#2563EB" stroke="none" stroke-width="1" opacity="1" />
+<text x="1348.0" y="232.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >PLT-05</text>
+<text x="1394.0" y="232.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >CI/CD and modern app…</text>
+<text x="1538.0" y="232.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+1</text>
+<rect x="1338.0" y="248.0" width="206.0" height="26.0" rx="5" fill="hsl(80,62%,55%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1338.0" y="248.0" width="4.0" height="26.0" rx="2" fill="#7C3AED" stroke="none" stroke-width="1" opacity="1" />
+<text x="1348.0" y="265.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >STR-04</text>
+<text x="1394.0" y="265.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Data and AI value re…</text>
+<text x="1538.0" y="265.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+2</text>
+<rect x="1600.0" y="116.0" width="206.0" height="26.0" rx="5" fill="hsl(55,62%,56%)" stroke="#fff" stroke-width="1" opacity="0.92" />
+<rect x="1600.0" y="116.0" width="4.0" height="26.0" rx="2" fill="#DC2626" stroke="none" stroke-width="1" opacity="1" />
+<text x="1610.0" y="133.0" font-size="10.5" fill="#0F172A" text-anchor="start" font-weight="700" >SEC-06</text>
+<text x="1656.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="start" font-weight="400" >Application and supp…</text>
+<text x="1800.0" y="133.0" font-size="10" fill="#0F172A" text-anchor="end" font-weight="700" >+2</text>
+</svg>
